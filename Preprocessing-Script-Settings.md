@@ -103,7 +103,8 @@ enabled).
   * The contigs contained in these bubbles should at least be contiguous in some fashion. (This will [eventually be validated](https://github.com/marbl/MetagenomeScope/issues/85).)
 * `-ubl` If this optional argument is passed -- and if `-ub` is passed -- then the pre-identified bubbles file specified by `-ub` will be processed looking for contig labels instead of IDs.
 * `-up` Like `-ub`, this optional argument lets you pass in a file describing pre-identified miscellaneous patterns in the input graph, which will be automatically highlighted and colored.
-  * Each line of the file should be formatted as `(pattern type)\t(all node IDs in the pattern, separated by tabs)`. "`pattern type`" can be any string not containing a tab or newline that describes the type of the pattern.
+  * Each line of the file should be formatted as `(pattern type)\t(all node IDs in the pattern, separated by tabs)`.
+    * `(pattern type)` can be any string not containing a tab or newline. It's the name of the pattern, seen when it is selected in the viewer interface.
   * User-defined bubbles, if present, will be processed by MetagenomeScope before user-defined misc. patterns. So if a contig is present in multiple "groups" for whatever reason, the user-defined bubble will be given higher priority.
   * The same contig can't be contained in multiple misc. patterns. As with the user-specified bubbles file, misc. patterns are processed starting from the first line and going down; any patterns containing already-"used" contigs will be skipped.
 * `-upl` If this optional argument is passed -- and if `-up` is passed -- then the pre-identified misc. patterns file specified by `-up` will be processed looking for contig labels instead of IDs.
