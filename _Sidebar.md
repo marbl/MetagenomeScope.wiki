@@ -1,1 +1,23 @@
-etst
+# MetagenomeScope Wiki
+
+## Preprocessing Script
+
+[Overview](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Overview)
+
+[System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements)
+
+Settings
+
+## Viewer Interface
+
+Overview
+
+Settings
+
+## Miscellany
+
+[Acknowledgements](https://github.com/marbl/MetagenomeScope/wiki/Acknowledgements)
+
+[License](https://github.com/marbl/MetagenomeScope/wiki/License)
+
+[Contact](https://github.com/marbl/MetagenomeScope/wiki/Contact)
