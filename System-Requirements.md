@@ -1,4 +1,3 @@
-## Preprocessing Script
 * 64-bit Linux system (in order to run the C++ binary contained in
   `graph_collator/spqr`) -- however, I'm working on getting a makefile set up
   to make this platform-independent eventually (see
@@ -10,12 +9,3 @@
     [this issue](https://github.com/fedarko/MetagenomeScope/issues/235)
     for details).
 * [PyGraphviz](https://pygraphviz.github.io/)
-
-## Viewer Interface
-
-* Any modern internet browser (with JavaScript enabled) should be
-  fine. At present, Google Chrome and Mozilla Firefox are recommended,
-  since I haven't done a lot of testing on other browsers yet.
-  (If you run into any problems using the viewer interface on
-  your browser of choice, please let me know and I can look
-  into it.)
