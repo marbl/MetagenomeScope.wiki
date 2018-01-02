@@ -1,6 +1,4 @@
-# MetagenomeScope Wiki
-
-## Preprocessing Script
+# Preprocessing Script
 
 [Overview](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Overview)
 
@@ -8,13 +6,13 @@
 
 Settings
 
-## Viewer Interface
+# Viewer Interface
 
 Overview
 
 Settings
 
-## Miscellany
+# Miscellany
 
 [Acknowledgements](https://github.com/marbl/MetagenomeScope/wiki/Acknowledgements)
 
