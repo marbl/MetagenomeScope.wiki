@@ -1,4 +1,4 @@
-# Preprocessing Script
+## Preprocessing Script
 * 64-bit Linux system (in order to run the C++ binary contained in
   `graph_collator/spqr`) -- however, I'm working on getting a makefile set up
   to make this platform-independent eventually (see
@@ -11,7 +11,7 @@
     for details).
 * [PyGraphviz](https://pygraphviz.github.io/)
 
-# Viewer Interface
+## Viewer Interface
 
 * Any modern internet browser (with JavaScript enabled) should be
   fine. At present, Google Chrome and Mozilla Firefox are recommended,
