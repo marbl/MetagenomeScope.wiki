@@ -4,7 +4,7 @@
 
 [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements)
 
-Settings
+[Settings](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Settings)
 
 # Viewer Interface
 
