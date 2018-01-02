@@ -16,9 +16,7 @@
 
 # Tutorial
 
-Preprocessing Script
-
-Viewer Interface
+[Coming soon!](https://github.com/marbl/MetagenomeScope/issues/6)
 
 # Miscellany
 
