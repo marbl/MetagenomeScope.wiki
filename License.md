@@ -1,0 +1,1 @@
+MetagenomeScope is licensed under the [GNU GPL, version 3](https://www.gnu.org/copyleft/gpl.html).
