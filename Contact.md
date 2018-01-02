@@ -1,5 +1,3 @@
-# Contact
-
 Feel free to let us know if you have any suggestions, comments, or other
 feedback about MetagenomeScope.
 
