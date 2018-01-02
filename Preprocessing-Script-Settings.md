@@ -1,14 +1,10 @@
-Running `collate.py` will process an assembly graph file so that
-it can be visualized. The syntax for this is
+Running `collate.py` will process an assembly graph file so that it can be visualized, producing a SQLite3 `.db` file that can be loaded in the viewer interface to visualize the assembly graph. The syntax for invoking `collate.py` is:
 
-`./collate.py [-h] -i INPUTFILE -o OUTPUTPREFIX [-d OUTPUTDIRECTORY] [-pg]
-    [-px] [-w] [-b BICOMPONENTSFILE] [-ub USERBUBBLEFILE] [-ubl]
-    [-up USERPATTERNFILE] [-upl]`
+`./collate.py [-h] -i INPUTFILE -o OUTPUTPREFIX [-d OUTPUTDIRECTORY] [-pg] [-px] [-w] [-b BICOMPONENTSFILE] [-ub USERBUBBLEFILE] [-ubl] [-up USERPATTERNFILE] [-upl]`
 
 ### Script output
 
-The script will always produce a `.db` file that can be loaded in the viewer
-application to visualize the assembly graph.
+The script will always produce a `.db` file.
 
 If the `-pg` argument is passed, `.gv` files (in the DOT language)
 for each connected component of the assembly graph will be generated; if the
