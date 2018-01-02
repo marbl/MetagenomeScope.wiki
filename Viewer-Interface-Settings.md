@@ -6,7 +6,7 @@ There are three categories of settings, each housed in its own tab:
 [animation](#animation-settings), [performance](#performance-settings), and
 [colors](#color-settings).
 
-# Animation Settings
+## Animation Settings
 
 The viewer interface contains a few features designed to help provide the user
 with information as certain events occur -- for example, the progress bar is
@@ -32,14 +32,14 @@ these settings are by no means comprehensive.**
    progress bar as a connected component is drawn, you can disable the `Update
    status text while drawing connected components` setting.
 
-# Performance Settings
+## Performance Settings
 
 The settings here can be used to obtain slight increases in performance of the
 application when visualizing large connected components. (As with the animation
 settings, these settings are certainly not comprehensive -- other settings may
 be added in the future to yield more performance benefits.)
 
-# Color Settings
+## Color Settings
 
 You can change the colors used in various parts of the graph drawings in this
 settings tab. Configurations of colors can also be exported to a
