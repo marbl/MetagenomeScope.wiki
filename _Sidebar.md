@@ -10,6 +10,8 @@
 
 [Overview](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Overview)
 
+[Controls](https://github.com/marbl/MetagenomeScope/wiki/Controls)
+
 [Settings](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Settings)
 
 # Miscellany
