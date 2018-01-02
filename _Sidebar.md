@@ -14,6 +14,12 @@
 
 [Settings](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Settings)
 
+# Tutorial
+
+Preprocessing Script
+
+Viewer Interface
+
 # Miscellany
 
 [License](https://github.com/marbl/MetagenomeScope/wiki/License)
