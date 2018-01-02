@@ -8,7 +8,7 @@ Settings
 
 # Viewer Interface
 
-Overview
+[Overview](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Overview)
 
 Settings
 
