@@ -16,7 +16,11 @@
 
 # Tutorial
 
-[Coming soon!](https://github.com/marbl/MetagenomeScope/issues/6)
+[Overview](https://github.com/marbl/MetagenomeScope/wiki/Tutorial)
+
+Preprocessing Script Tutorial
+
+Viewer Interface Tutorial
 
 # Miscellany
 
