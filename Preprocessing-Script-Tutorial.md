@@ -1,3 +1,5 @@
+**NOTE: This tutorial isn't finished yet, sorry. Please check back soon -- in the meantime, feel free to [contact us](https://github.com/marbl/MetagenomeScope/wiki/Contact) with any questions about MetagenomeScope.**
+
 This tutorial will take you through the process of converting an assembly graph file into a SQLite3 database file that can be visualized in MetagenomeScope's viewer interface application. This will necessitate using MetagenomeScope's [preprocessing script](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Overview), a command-line tool.
 
 ## Installing the script
