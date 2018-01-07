@@ -1,0 +1,6 @@
+This tutorial is divided into two smaller tutorials, each of which focuses on one part of MetagenomeScope:
+
+1. Using MetagenomeScope's preprocessing script to convert an assembly graph file into a database file that can be visualized in MetagenomeScope's viewer interface.
+2. Visualizing a database file in MetagenomeScope's viewer interface.
+
+Although these tutorials can be followed sequentially, either sub-tutorial can be used in isolation. 
