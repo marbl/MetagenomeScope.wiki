@@ -1,3 +1,5 @@
+**NOTE: This page isn't finished yet, sorry. Please check back soon -- in the meantime, feel free to [contact us](https://github.com/marbl/MetagenomeScope/wiki/Contact) with any questions about MetagenomeScope.**
+
 ## Edge Scaling
 
 If the input assembly graph file has edge frequencies given (either as `bsize`
