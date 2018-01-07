@@ -15,6 +15,7 @@
 [Settings](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Settings)
 
 # Tutorial
+**(Work in progress)**
 
 [Overview](https://github.com/marbl/MetagenomeScope/wiki/Tutorial)
 
