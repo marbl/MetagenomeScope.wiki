@@ -18,7 +18,7 @@
 
 [Overview](https://github.com/marbl/MetagenomeScope/wiki/Tutorial)
 
-Preprocessing Script Tutorial
+[Preprocessing Script Tutorial](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Tutorial)
 
 Viewer Interface Tutorial
 
