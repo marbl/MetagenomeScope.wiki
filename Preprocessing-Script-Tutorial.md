@@ -12,7 +12,7 @@ The preprocessing script should work with any assembly graph in GFA, GML, or Las
 
 ### Commands
 
-TODO -- installation location of collate.py should be taken care of in INSTALLING.txt / in the installation section above in this tutorial. that should be used here.
+**TODO -- installation location of collate.py should be taken care of in INSTALLING.txt / in the installation section above in this tutorial. that should be used here.**
 
 Our objective is to convert the given assembly graph file into a database file ready for visualization in the viewer interface. The simplest way to do this is to run the following command:
 
