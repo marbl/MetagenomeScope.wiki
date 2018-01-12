@@ -19,3 +19,5 @@ As of January 11, 2018, there are two versions of the script: one which generate
 ## Requirements specific to the SPQR version (`graph_collator/collate.py`)
 
 * [OGDF](http://www.ogdf.net/doku.php)
+  * Linux/Mac OS installation instructions are located [here](http://www.ogdf.net/doku.php/tech:installgcc).
+  * Windows (with Visual Studio) installation instructions are located [here](http://www.ogdf.net/doku.php/tech:installvcc).
