@@ -8,36 +8,7 @@ browser with Javascript enabled. You can just open your browser to your local
 copy of the viewer interface's HTML file, located in viewer/index.html.)
 
 Hopefully these instructions should be sufficient for getting everything up
-and working, but if you run into any problems please feel free to contact me
-at the email address "mfedarko at umd dot edu" (with no quotes, and with the
-"at" and "dot" replaced with @ and . respectively).
-
-## External Libraries Required
-
-1. Python 2.7 (higher versions of Python 2.x should work, I think)
-2. NumPy
-3. Graphviz
-4. PyGraphviz
-
-1. Python 2.x is installed by default with many systems.
-   Installation instructions for Python (as well as instructions for checking
-   to see if you already have Python installed) are located here:
-   https://wiki.python.org/moin/BeginnersGuide/Download
-
-2. Installation instructions for NumPy are located here:
-   https://www.scipy.org/scipylib/download.html
-
-3. Installation instructions for Graphviz are located here:
-   http://www.graphviz.org/Download.php
-   NOTE that we recommend using a version of Graphviz dated on or after
-   2.41.20170712.0019, due to a bug in edge routing that was fixed before
-   that release. (Details regarding this issue are available at
-   https://github.com/fedarko/MetagenomeScope/issues/235, if you're curious.)
-
-4. Installation instructions for PyGraphviz are located here:
-   https://pypi.python.org/pypi/pygraphviz
-   It might be easiest to install PyGraphviz through "pip" or another Python
-   package manager.
+and working, but if you run into any problems please feel free to [contact us](https://github.com/marbl/MetagenomeScope/wiki/Contact) with any questions.
 
 ## Compiling the SPQR Script
 
