@@ -7,7 +7,7 @@ As of January 11, 2018, there are two versions of the script: one which generate
    to see if you already have Python installed) are located [here](https://wiki.python.org/moin/BeginnersGuide/Download).
 * [NumPy](http://www.numpy.org/)
   * Installation instructions are located [here](https://www.scipy.org/scipylib/download.html).
-* [Graphviz](http://graphviz.org/), with the `dot` and (for the SPQR mode) `sfdp` layout programs installed
+* [Graphviz](http://graphviz.org/), with the `dot` layout program installed
   * Using a version after `2.41.20170712.0019` is recommended (see
     [this issue](https://github.com/fedarko/MetagenomeScope/issues/235)
     for details).
@@ -18,6 +18,9 @@ As of January 11, 2018, there are two versions of the script: one which generate
 
 ## Requirements specific to the SPQR version (`graph_collator/collate.py`)
 
+* The `sfdp` layout program contained in Graphviz
+  * `sfdp` should usually be installed by default with Graphviz, fortunately.
 * [OGDF](http://www.ogdf.net/doku.php)
+  * If you're using a non-64-bit Linux system, you're going to need to compile your own binary of the SPQR script. See the [installation page](https://github.com/marbl/MetagenomeScope/wiki/Installing-the-Preprocessing-Script/) of this wiki for information on downloading and building OGDF to do that.
   * Linux/Mac OS installation instructions are located [here](http://www.ogdf.net/doku.php/tech:installgcc).
   * Windows (with Visual Studio) installation instructions are located [here](http://www.ogdf.net/doku.php/tech:installvcc).
