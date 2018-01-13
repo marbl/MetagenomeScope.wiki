@@ -2,7 +2,7 @@ Running `collate.py` will process an assembly graph file so that it can be visua
 
 `./collate.py [-h] -i INPUTFILE -o OUTPUTPREFIX [-d OUTPUTDIRECTORY] [-pg] [-px] [-w] [-b BICOMPONENTSFILE] [-ub USERBUBBLEFILE] [-ubl] [-up USERPATTERNFILE] [-upl]`
 
-### Script output
+## Script output
 
 The script will always produce a `.db` file.
 
@@ -51,7 +51,7 @@ those of the `prefix_links` and `prefix_bicmps` files, then those files will be
 either deleted (if `-w` is enabled) or an error will be raised (if `-w` is not
 enabled).
 
-### Command-line argument descriptions
+## Command-line argument descriptions
 
 * `-i` The input assembly graph file to be used.
 * `-o` The file prefix to be used for all files generated. As an example, given
@@ -109,7 +109,7 @@ enabled).
   * The same contig can't be contained in multiple misc. patterns. As with the user-specified bubbles file, misc. patterns are processed starting from the first line and going down; any patterns containing already-"used" contigs will be skipped.
 * `-upl` If this optional argument is passed -- and if `-up` is passed -- then the pre-identified misc. patterns file specified by `-up` will be processed looking for contig labels instead of IDs.
 
-#### A note about node dimensions
+### A note about node dimensions
 Graphviz seems to round input node dimensions to the nearest point value
 (where an inch is
 [defined as 72 points](http://www.graphviz.org/doc/info/attrs.html)).
@@ -123,7 +123,7 @@ produced via `-pg`.
 This results in a very slight discrepancy in node sizes between the viewer
 interface and Graphviz' drawings.
 
-#### A note about single node components
+### A note about single node components
 To save time and space, we don't actually call Graphviz to lay out connected
 components containing one node and no edges or node groups. Instead, we
 position each node in the center of an appropriately-sized connected component,
