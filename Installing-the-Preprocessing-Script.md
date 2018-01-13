@@ -35,12 +35,7 @@ Compiling the script has four primary steps:
 3. Modify the OGDF_LINK variable in Makefile to point to your _release/
    directory of OGDF.
 
-4. Run "make" to compile the SPQR script.
-    -On Linux and Mac systems, this should be doable by just running
-     "make" in the root directory of MetagenomeScope, assuming the
-     aforementioned changes have been made.
-    -On Windows systems, something like CMake or Cygwin may be needed
-     to run make. (I don't have enough experience with Windows to say,
-     sorry; I'll try to test this out on a Windows system eventually.)
-    -You may also need to modify the COMPILER and CFLAGS variables in the
-     Makefile if you're using a different C++ compiler than g++.
+4. Run `make` to compile the SPQR script.
+  * On Linux and Mac systems, this should be doable by just running `make` in the root directory of MetagenomeScope, assuming the aforementioned changes have been made.
+  * On Windows systems, something like CMake or Cygwin may be needed to run `make`. (I don't have enough experience with Windows to say, sorry; I'll try to test this out on a Windows system eventually.)
+  * You may also need to modify the COMPILER and CFLAGS variables in the Makefile if you're using a different C++ compiler than g++.
