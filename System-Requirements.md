@@ -22,5 +22,3 @@ As of January 11, 2018, there are two versions of the script: one which generate
   * `sfdp` should usually be installed by default with Graphviz, fortunately.
 * [OGDF](http://www.ogdf.net/doku.php)
   * If you're using a non-64-bit Linux system, you're going to need to compile your own binary of the SPQR script. See the [installation page](https://github.com/marbl/MetagenomeScope/wiki/Installing-the-Preprocessing-Script/) of this wiki for information on downloading and building OGDF to do that.
-  * Linux/Mac OS installation instructions are located [here](http://www.ogdf.net/doku.php/tech:installgcc).
-  * Windows (with Visual Studio) installation instructions are located [here](http://www.ogdf.net/doku.php/tech:installvcc).
