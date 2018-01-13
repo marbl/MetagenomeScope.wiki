@@ -2,28 +2,28 @@
 
 [Overview](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Overview)
 
-[System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements)
+* [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements)
 
-[Installation](https://github.com/marbl/MetagenomeScope/wiki/Installing-the-Preprocessing-Script)
+* [Installation](https://github.com/marbl/MetagenomeScope/wiki/Installing-the-Preprocessing-Script)
 
-[Settings](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Settings)
+* [Settings](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Settings)
 
 # Viewer Interface
 
 [Overview](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Overview)
 
-[Controls](https://github.com/marbl/MetagenomeScope/wiki/Controls)
+* [Controls](https://github.com/marbl/MetagenomeScope/wiki/Controls)
 
-[Settings](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Settings)
+* [Settings](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Settings)
 
 # Tutorial
 **(Work in progress)**
 
 [Overview](https://github.com/marbl/MetagenomeScope/wiki/Tutorial)
 
-[Preprocessing Script Tutorial](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Tutorial)
+* [Preprocessing Script Tutorial](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Tutorial)
 
-Viewer Interface Tutorial
+* Viewer Interface Tutorial
 
 # Miscellany
 
