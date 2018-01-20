@@ -1,6 +1,6 @@
 Running `collate.py` will process an assembly graph file so that it can be visualized, producing a SQLite3 `.db` file that can be loaded in the viewer interface to visualize the assembly graph. The syntax for invoking `collate.py` is:
 
-`./collate.py [-h] -i INPUTFILE -o OUTPUTPREFIX [-d OUTPUTDIRECTORY] [-pg] [-px] [-w] [-b BICOMPONENTSFILE] [-ub USERBUBBLEFILE] [-ubl] [-up USERPATTERNFILE] [-upl]`
+`./collate.py [-h] -i INPUTFILE -o OUTPUTPREFIX [-d OUTPUTDIRECTORY] [-pg] [-px] [-sp] [-w] [-b BICOMPONENTSFILE] [-ub USERBUBBLEFILE] [-ubl] [-up USERPATTERNFILE] [-upl]`
 
 ## Script output
 
@@ -10,6 +10,8 @@ If the `-pg` argument is passed, `.gv` files (in the DOT language)
 for each connected component of the assembly graph will be generated; if the
 `-px` argument is passed, `.xdot` files (in the xdot language) for each
 connected component of the assembly graph will be generated.
+
+If `-sp` is passed, `.txt` files containing information about the nodes contained within all types structural patterns identified in the assembly graph.
 
 The script will also generate a few types of auxiliary files containing various
 information about the structure of the assembly graph. These files are:
@@ -81,11 +83,10 @@ enabled).
       scaling that produces .xdot files.
     * Also see the [note](#a-note-about-single-node-components) below about
       components containing one node and no other elements.
-* `-b` This optional argument lets you pass in an existing file indicating the
-  separation pairs in the graph (to be used in the detection of complex
-  bubbles) to the script.
+* `-sp` This optional argument will produce .txt files in the output directory describing the nodes contained in the various types of structural patterns identified in the assembly graph.
+    * Files will only be created for structural pattern types that were identified in the graph; so if an input assembly graph only contained chains (and no bubbles, frayed ropes, cyclic chains, etc.) then only a file named `chains.txt` will be produced.
 * `-w` This optional argument allows the overwriting of output files
-  (.db/.xdot/.gv/links/single_links/bicmps/.info/spqr.gml files).
+  (.db/.xdot/.gv/links/single_links/bicmps/.info/spqr.gml/structural pattern .txt files).
   If this argument is **not** given, then:
     * An error will be raised if writing a .db file would cause another
       .db file to be overwritten.
@@ -97,6 +98,9 @@ enabled).
       directory named `e_coli.db/` in the output directory while attempting to
       produce a file named `e_coli.db`) will cause an error/warning to be
       raised regardless of whether or not `-w` is set.
+* `-b` This optional argument lets you pass in an existing file indicating the
+  separation pairs in the graph (to be used in the detection of complex
+  bubbles) to the script.
 * `-ub` This optional argument lets you pass in a file describing pre-identified bubbles in the input graph, which will be automatically highlighted and grouped (as with "normal" bubbles discovered by MetagenomeScope).
   * The format of this file should match MetaCarvel's `bubbles.txt` output file: each line of the file should be formatted as `(source contig ID)\t(sink contig ID)\t(all node IDs in the bubble, including source and sink IDs, all separated by tabs)`.
   * As with normal MetagenomeScope-identified bubbles, the same contig can't be contained in multiple bubbles. Bubbles specified in the input file here are processed starting from the first line and going down; any bubbles containing already-"used" contigs will be skipped.
