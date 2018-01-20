@@ -11,7 +11,7 @@ for each connected component of the assembly graph will be generated; if the
 `-px` argument is passed, `.xdot` files (in the xdot language) for each
 connected component of the assembly graph will be generated.
 
-If `-sp` is passed, `.txt` files containing information about the nodes contained within all types structural patterns identified in the assembly graph.
+If `-sp` is passed, `.txt` files containing information about the nodes contained within all types of structural patterns identified in the assembly graph will be generated.
 
 The script will also generate a few types of auxiliary files containing various
 information about the structure of the assembly graph. These files are:
