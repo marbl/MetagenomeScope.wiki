@@ -21,7 +21,8 @@ As of January 11, 2018, there are two versions of the script: one which generate
 
 * The `sfdp` layout program contained in Graphviz
   * `sfdp` should usually be installed by default with Graphviz, fortunately.
-* The `libgts-dev` library
-  * The triangulation functionality provided by `libgts` is used by `sfdp` when generating layouts in the SPQR mode, in order to smooth things out.
+* The GTS library (`libgts-dev` on Debian/Ubuntu systems)
+  * The triangulation functionality provided by GTS is used by `sfdp` when generating layouts in the SPQR mode, in order to smooth things out.
+  * If you don't want to install GTS, you can use the `-nt` argument to disable triangle smoothing in the SPQR mode. (This might make certain layouts in the SPQR mode appear more cluttered, though.)
 * [OGDF](http://www.ogdf.net/doku.php)
   * If you're using a non-64-bit Linux system, you're going to need to compile your own binary of the SPQR script. See the [installation page](https://github.com/marbl/MetagenomeScope/wiki/Installing-the-Preprocessing-Script/) of this wiki for information on downloading and building OGDF to do that.
