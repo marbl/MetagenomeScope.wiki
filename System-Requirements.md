@@ -15,6 +15,7 @@ As of January 11, 2018, there are two versions of the script: one which generate
 * [PyGraphviz](https://pygraphviz.github.io/)
   * Installation instructions are located [here](https://pypi.python.org/pypi/pygraphviz).
   * Depending on your system, it may be easiest to install PyGraphviz through [pip](https://pypi.python.org/pypi/pip) or another Python package manager.
+  * From personal experience, I found that installing `pkg-config` before installing PyGraphviz helped resolve issues I had with importing it. If you're having trouble getting PyGraphviz installed, looking over the comments in [this issue](https://github.com/pygraphviz/pygraphviz/issues/54) in the PyGraphviz repository might be helpful.
 
 ## Requirements specific to the SPQR version (`graph_collator/collate.py`)
 
