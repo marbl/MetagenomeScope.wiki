@@ -2,7 +2,7 @@ A variety of settings are available in the viewer interface. These are
 accessible via the `Settings` button located near the top of the controls
 panel, which should be viewable on the left side of the application's display.
 
-There are three categories of settings, each housed in its own tab:
+There are multiple categories of settings, each housed in its own tab:
 [animation](#animation-settings), [performance](#performance-settings),
 [colors](#color-settings), and [keyboard navigation](#keyboard-navigation-settings).
 
