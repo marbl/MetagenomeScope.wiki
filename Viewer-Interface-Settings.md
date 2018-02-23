@@ -3,8 +3,8 @@ accessible via the `Settings` button located near the top of the controls
 panel, which should be viewable on the left side of the application's display.
 
 There are three categories of settings, each housed in its own tab:
-[animation](#animation-settings), [performance](#performance-settings), and
-[colors](#color-settings).
+[animation](#animation-settings), [performance](#performance-settings),
+[colors](#color-settings), and [keyboard navigation](#keyboard-navigation-settings).
 
 ## Animation Settings
 
@@ -46,3 +46,9 @@ settings tab. Configurations of colors can also be exported to a
 [.tsv](https://en.wikipedia.org/wiki/Tab-separated_values) file; these files
 can later be imported into the viewer interface, to avoid having to manually
 set the color settings multiple times.
+
+## Keyboard Navigation Settings
+
+In this tab, you can enable or disable left/right navigation between node groups in the graph using the left/right arrow keys and A/D keys. If/when more keyboard navigation features are added to MetagenomeScope in the future, I'll include settings for enabling/disabling them here also.
+
+(Please note that keyboard navigation features are only supported for desktop browsers.)
