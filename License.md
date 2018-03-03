@@ -4,4 +4,4 @@ License information for MetagenomeScope's dependencies is included in the root d
 
 ### A note about copyright years
 
-The copyright years at the top of each file are given as a hyphenated range (e.g. 20xx-20yy) with the understanding that each year included in this range represents a "copyrightable year" in which a version of MetagenomeScope's code was publicly released on GitHub. (This note is included per the GPL guidelines [here](https://www.gnu.org/licenses/gpl-howto.en.html).)
+The copyright years at the top of each of MetagenomeScope's code files are given as a hyphenated range (e.g. `20xx-20yy`) with the understanding that each year included in this range represents a "copyrightable year" in which a version of MetagenomeScope's code was publicly released on GitHub. (This note is included per the GPL guidelines [here](https://www.gnu.org/licenses/gpl-howto.en.html).)
