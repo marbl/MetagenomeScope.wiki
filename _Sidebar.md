@@ -27,6 +27,8 @@
 
 # Miscellany
 
+[Demo](https://github.com/marbl/MetagenomeScope/wiki/Demo)
+
 [License](https://github.com/marbl/MetagenomeScope/wiki/License)
 
 [Acknowledgements](https://github.com/marbl/MetagenomeScope/wiki/Acknowledgements)
