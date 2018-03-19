@@ -29,9 +29,7 @@ these settings are by no means comprehensive.**
    "indeterminate"
    status in the progress bar, you can disable the `Show moving stripes on
    indeterminate progress bars` setting.
- * If you would like to turn off the text messages displayed underneath the
-   progress bar as a connected component is drawn, you can disable the `Update
-   status text while drawing connected components` setting.
+ * As connected components in the graph are drawn, a block of text underneath the progress bar is periodically updated to indicate the status of what's happening. The `Update status text while drawing connected components` setting can be used to toggle this behavior.
 
 ## Performance Settings
 
