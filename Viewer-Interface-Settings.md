@@ -25,10 +25,7 @@ visual updates provided by the viewer interface. **Please note, however, that
 these settings are by no means comprehensive.**
 
  * The automatic "panning" behavior of the viewport during finishing can be toggled via the `Automatically pan the viewport during finishing` setting.
- * If you would like to turn off the stripe effect used to show an
-   "indeterminate"
-   status in the progress bar, you can disable the `Show moving stripes on
-   indeterminate progress bars` setting.
+ * An "indeterminate" status in the progress bar (used while certain operations are happening), by default, causes the progress bar to be animated with moving stripes. This behavior can be toggled via the `Show moving stripes on indeterminate progress bars` setting.
  * As connected components in the graph are drawn, a block of text underneath the progress bar is periodically updated to indicate the status of what's happening. The `Update status text while drawing connected components` setting can be used to toggle this behavior.
 
 ## Performance Settings
