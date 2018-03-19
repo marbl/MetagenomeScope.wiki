@@ -1,5 +1,25 @@
 **NOTE: This page isn't finished yet, sorry. Please check back soon -- in the meantime, feel free to [contact us](https://github.com/marbl/MetagenomeScope/wiki/Contact) with any questions about MetagenomeScope.**
 
+## Drawing
+
+## Selected Elements
+
+As you select elements (nodes, edges, node groups/clusters) in the graph, they'll show up here. You can click each of these sections' headers to toggle a table showing all selected elements of a given type.
+
+## Searching
+
+You can search for nodes (using either ID or label) using this field.
+
+## Display Options
+
+### Collapse all/Uncollapse all
+
+### Reduce all edges to straight lines
+
+### Filter edges by weight
+
+### Node Colorization
+
 ## Edge Scaling
 
 If the input assembly graph file has edge frequencies given (either as `bsize`
@@ -60,3 +80,7 @@ Paths can be exported as either a comma-separated
 or as a scaffold in the
 [AGP](https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/)
 file format.
+
+## Export Graph View
+
+## Test Layouts
