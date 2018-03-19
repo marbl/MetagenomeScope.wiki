@@ -24,6 +24,7 @@ A few settings are available that you can use to disable some of the
 visual updates provided by the viewer interface. **Please note, however, that
 these settings are by no means comprehensive.**
 
+ * The automatic "panning" behavior of the viewport during finishing can be toggled via the `Automatically pan the viewport during finishing` setting.
  * If you would like to turn off the stripe effect used to show an
    "indeterminate"
    status in the progress bar, you can disable the `Show moving stripes on
