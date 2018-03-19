@@ -18,7 +18,7 @@ You can search for nodes (using either ID or label) using this field.
 
 ### Filter edges by weight
 
-### Node Colorization
+## Node Colorization
 
 ## Edge Scaling
 
