@@ -2,9 +2,9 @@
 
 ## Drawing
 
-The buttons here can be used to select and draw a connected component in the graph. Note that we identify connected components as [weakly connected components](http://mathworld.wolfram.com/WeaklyConnectedComponent.html).
+The buttons here can be used to select and draw a [weakly connected component](http://mathworld.wolfram.com/WeaklyConnectedComponent.html) in the graph.
 
-Components are ordered by number of nodes: so component 1 will contain the most nodes, followed by component 2, and so on.
+Components are ordered by the number of nodes they contain: so component 1 will contain the most nodes, followed by component 2, and so on.
 
 ## Selected Elements
 
