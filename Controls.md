@@ -1,5 +1,13 @@
 **NOTE: This page isn't finished yet, sorry. Please check back soon -- in the meantime, feel free to [contact us](https://github.com/marbl/MetagenomeScope/wiki/Contact) with any questions about MetagenomeScope.**
 
+## Selecting a File
+
+The `Demo .db` and `Choose .db file` buttons can be used to load graphs (represented as .db files) in the viewer interface.
+
+### Demoing a File
+
+The `Demo .db` button can be used to load files stored on the server where the viewer interface is being hosted. This button will only work when the viewer interface is hosted on a server somehow: so, for example, if you download the viewer interface code and open it up locally in a browser, loading .db files using this button won't work (because demoed files are loaded using [XMLHttpRequests](https://en.wikipedia.org/wiki/XMLHttpRequest)).
+
 ## Drawing
 
 The buttons here can be used to select and draw a [weakly connected component](http://mathworld.wolfram.com/WeaklyConnectedComponent.html) in the graph.
