@@ -21,6 +21,7 @@ Components are ordered by the number of nodes they contain: so component 1 will 
 As you select elements (nodes, edges, node groups/clusters) in the graph, they'll show up here. You can click each of these sections' headers to toggle a table showing all selected elements of a given type.
 
 ## Searching
+_Not supported in the decomposition modes._
 
 You can search for nodes (using either ID or label) using this field.
 
@@ -31,6 +32,7 @@ You can search for nodes (using either ID or label) using this field.
 You can collapse or uncollapse individual node groups in the graph by right-clicking on them (using a device that supports mouse controls). On mobile devices, you can collapse/uncollapse individual node groups by tapping on them with two fingers.
 
 ### All Node Groups
+_Not supported in the decomposition modes._
 
 The `Collapse all Node Groups` button can be used to collapse or uncollapse all node groups in the currently drawn connected component. Its label and function (collapse all vs. uncollapse all) changes as you collapse or uncollapse node groups in the connected component.
 
@@ -41,6 +43,7 @@ The `Reduce all edges to straight lines` button changes the styling on all edges
 *Note* that this functionality is under development, and might not function perfectly (e.g. leaving some edges un-straightened) for certain cases.
 
 ## Filter edges by weight
+_Not supported in the decomposition modes._
 
 This button opens a dialog with three elements: 1) a histogram of edge weights in the currently drawn component, 2) an option to change the suggested bin count on the histogram, and 3) a control to hide all edges in the component below a certain weight.
 
@@ -76,6 +79,7 @@ The remaining non-outlier edges in a connected component are scaled relatively,
 without taking detected outlier edges' frequencies into account.
 
 ## Viewing Scaffolds
+_Not supported in the decomposition modes._
 
 You can use the `View Scaffolds` section of the control panel to visualize
 scaffolds described within an
@@ -94,6 +98,7 @@ used as a `component_id` in AGP files to refer to that node group as a part of
 a scaffold.
 
 ## Manual Assembly Finishing
+_Not supported in the decomposition modes._
 
 The buttons in the `Assembly Finishing` section of the control panel can be
 used to select paths of contigs in the graph and export the resulting node
@@ -120,6 +125,7 @@ file format.
 These controls can be used to download a screenshot of what's currently displayed on the screen in the graph.
 
 ## Test Layouts
+_Not supported in the decomposition modes._
 
 This field can be used to apply various layout algorithms supported by Cytoscape.js to the currently drawn component. [Here's](http://js.cytoscape.org/#layouts) a list of the default layouts.
 
