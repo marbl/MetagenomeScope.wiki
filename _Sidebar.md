@@ -14,6 +14,8 @@
 
 * [Controls](https://github.com/marbl/MetagenomeScope/wiki/Controls)
 
+* [Edge Scaling](https://github.com/marbl/MetagenomeScope/wiki/Edge-Scaling)
+
 * [Settings](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Settings)
 
 # Tutorial
