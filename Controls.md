@@ -44,11 +44,15 @@ The `Reduce all edges to straight lines` button changes the styling on all edges
 
 This button opens a dialog with three elements: 1) a histogram of edge weights in the currently drawn component, 2) an option to change the suggested bin count on the histogram, and 3) a control to hide all edges in the component below a certain weight.
 
-This functionality is only supported for graphs where edge weights are present. So .db files produced from GFA or FASTG files, where edge weights aren't provided by default, won't have access to this functionality. (If your GFA/FASTG files contain edge weights as an optional property and would like MetagenomeScope to support this, [let us know](https://github.com/marbl/MetagenomeScope/wiki/Contact)!)
+This functionality is only supported for graphs where edge weights are present. So .db files produced from GFA or FASTG files, where edge weights aren't provided by default, won't have access to this functionality. (If your GFA/FASTG files contain edge weights as an optional property and you'd like MetagenomeScope to support this, [let us know](https://github.com/marbl/MetagenomeScope/wiki/Contact)!)
 
 *Note* that this functionality is under development, and might not function perfectly (e.g. not hiding certain edges) for certain cases.
 
 ## Node Colorization
+
+The various radio buttons here can be used to select a property to be used for node colorization in the currently drawn connected component. The color gradient used for colorization is defined in the [color settings](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Settings#color-settings).
+
+*Note* that—at least right now—some of these properties aren't fully supported by the viewer interface, and even some supported properties aren't available for certain types of graphs (e.g. GML files don't support GC content colorization due to sequence information not being included in those files by default). This situation will hopefully change in the future.
 
 ## Edge Scaling
 
@@ -113,4 +117,10 @@ file format.
 
 ## Export Graph View
 
+These controls can be used to download a screenshot of what's currently displayed on the screen in the graph.
+
 ## Test Layouts
+
+This field can be used to apply various layout algorithms supported by Cytoscape.js to the currently drawn component. [Here's](http://js.cytoscape.org/#layouts) a list of the default layouts.
+
+This is an experimental feature—we recommend sticking with the default layouts for most cases.
