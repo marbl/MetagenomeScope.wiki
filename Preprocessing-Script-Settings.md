@@ -112,6 +112,10 @@ enabled).
   * User-defined bubbles, if present, will be processed by MetagenomeScope before user-defined misc. patterns. So if a contig is present in multiple "groups" for whatever reason, the user-defined bubble will be given higher priority.
   * The same contig can't be contained in multiple misc. patterns. As with the user-specified bubbles file, misc. patterns are processed starting from the first line and going down; any patterns containing already-"used" contigs will be skipped.
 * `-upl` If this optional argument is passed -- and if `-up` is passed -- then the pre-identified misc. patterns file specified by `-up` will be processed looking for contig labels instead of IDs.
+* `-nbdf` If this optional argument is passed, DOT files for each nontrivial standard mode connected component (see the [note](#a-note-about-single-node-components) below) that *don't* use backfilling for node groups will be generated in the output directory. That is, these files (all with the suffix `_nobackfill.gv`) will contain all node groups in their respective connected component represented as "clusters" in Graphviz.
+  * This differs from the normal way we lay out graphs in standard mode using Graphviz, in which node groups are laid out separately and represented as rectangular nodes in the overall graph layout; these node groups are later "backfilled" to contain their children nodes. Since this makes all node groups "atomic" -- they're represented as nodes, so `dot` doesn't route any edges through them -- this has the effect of linearizing the graph in many cases.
+  * Using the `-pg` option will produce DOT files that do use backfilling. This is nice if you'd like to compare components' layouts with and without backfilling.
+  * Note that this option doesn't actually change the way the .db file is created -- that'll still use backfilling, regardless of this option. All passing `-nbdf` does is create extra DOT files in the output directory.
 
 ### A note about node dimensions
 Graphviz seems to round input node dimensions to the nearest point value
