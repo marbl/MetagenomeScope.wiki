@@ -29,3 +29,7 @@
   XMLHttpRequest was based on [this article](http://www.henryalgus.com/reading-binary-files-using-jquery-ajax/) by Henry Algus.
 * `drawEdgeWeightHistogram()` in the viewer interface's JS code was
   based on [this example of using a D3.js histogram](https://gist.github.com/mbostock/3048450) by Mike Bostock.
+
+## [Info Site](https://marbl.github.io/MetagenomeScope)
+
+See [the README](https://github.com/marbl/MetagenomeScope/blob/master/docs/README.md) in the `docs/` folder of this repository, where the code for the info site is stored.
