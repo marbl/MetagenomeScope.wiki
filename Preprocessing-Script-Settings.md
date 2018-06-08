@@ -58,6 +58,7 @@ enabled).
 * `-d` This optional argument specifies the name of the directory in which
   all output files will be stored. If this argument is not indicated, then all
   files will be generated in the current working directory.
+    * If the specified directory here does not already exist, then the preprocessing script will create it. In the case that the directory cannot be created (i.e. there exists a file in the current working directory with the same name as the specified directory), an error will be raised.
 * `-pg` This optional argument produces DOT files (suffix .gv) in the output
   directory. As an example, given the arguments `-o prefix` and `-pg` for an
   assembly graph with 3 connected components, the files `prefix.db`,
