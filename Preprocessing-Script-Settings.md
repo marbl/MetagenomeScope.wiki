@@ -50,7 +50,7 @@ enabled).
 
 * `-i` The input assembly graph file to be used.
     * Currently supported filetypes: `LastGraph` (Velvet), `GML` (MetaCarvel), `GFA`.
-    * `FASTG` support is in progress. In the interim, you can convert `FASTG` files to `GFA` files, which are already supported in MetagenomeScope, using a tool like [fastg2gfa](https://github.com/lh3/gfa1/blob/master/misc/fastg2gfa.c) (c/o [Heng Li](http://lh3lh3.users.sourceforge.net/)).
+    * `FASTG` support is in progress. In the interim, you can convert `FASTG` files to `GFA` files, which are already supported in MetagenomeScope, using [fastg2gfa](https://github.com/lh3/gfa1/blob/master/misc/fastg2gfa.c) and then [gfaview](https://github.com/lh3/gfa1/blob/master/gfaview.c) (both tools c/o [Heng Li](http://lh3lh3.users.sourceforge.net/)).
 * `-o` The file prefix to be used for all files generated. As an example, given
   the argument
   `-o prefix`, the file `prefix.db` would be generated. If .gv and/or .xdot
