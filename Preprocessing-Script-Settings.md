@@ -4,30 +4,23 @@ Running `collate.py` will process an assembly graph file so that it can be visua
 
 ## Script output
 
-The script will always produce a `.db` file.
-
-If the `-pg` argument is passed, `.gv` files (in the DOT language)
-for each connected component of the assembly graph will be generated; if the
-`-px` argument is passed, `.xdot` files (in the xdot language) for each
-connected component of the assembly graph will be generated.
-
-If `-sp` is passed, `.txt` files containing information about the nodes contained within all types of structural patterns identified in the assembly graph will be generated.
+The script will always produce a `.db` file. Certain arguments (`-pg`, `-px`, `-nbdf`, `-sp`) can be passed to produce more output files; for a thorough description of these arguments, see the [command-line argument descriptions](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Settings/#command-line-argument-descriptions).
 
 The script will also generate a few types of auxiliary files containing various
 information about the structure of the assembly graph. These files are:
 
-* `prefix_links`, where `prefix` is the output prefix passed via `-o`. Only one
+* `*_links`, where `*` is the output prefix passed via `-o`. Only one
   of these files will be generated per execution of `collate.py`. This file
   indicates all the edges in the assembly graph. If you pass in `-b` and the
   input assembly graph has unoriented contigs, then this file will not be
   generated (since it would be equivalent to the _single_links file in that
   case).
-* `prefix_single_links`, where `prefix` is the output prefix passed via `-o`.
+* `*_single_links`, where `*` is the output prefix passed via `-o`.
   This file will only be generated if the input assembly graph has unoriented
   contigs. In terms of currently supported input filetypes, this means that
   this file will only be generated when the input assembly graph is of type
   LastGraph or GFA.
-* `prefix_bicmps`, where `prefix` is the output prefix passed via `-o`. Only
+* `*_bicmps`, where `*` is the output prefix passed via `-o`. Only
   one of these files will be generated per execution of `collate.py`. This
   file indicates the various separation pairs contained within the assembly
   graph (see [Nijkamp et al.](https://www.ncbi.nlm.nih.gov/pubmed/24058058)
@@ -49,7 +42,7 @@ output directory will be deleted; however, if `-w` is not enabled, then an
 error will be raised.
 
 Similarly, if files exist in the output directory with filenames overlapping 
-those of the `prefix_links` and `prefix_bicmps` files, then those files will be
+those of the `*_links` and `*_bicmps` files, then those files will be
 either deleted (if `-w` is enabled) or an error will be raised (if `-w` is not
 enabled).
 
