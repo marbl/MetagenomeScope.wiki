@@ -1,3 +1,5 @@
+(Regarding `save_aux_file()` in the preprocessing script, and the `-w` option)
+
 When we call `check_file_existence()` before creating a new auxiliary
 file, a user or a process could get around this check for errors by
 creating a file or directory at the checked filepath after
