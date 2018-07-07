@@ -8,6 +8,8 @@
 
 * [Settings](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Settings)
 
+  * [Note on File Race Conditions](https://github.com/marbl/MetagenomeScope/wiki/Note-on-File-Race-Conditions)
+
 # Viewer Interface
 
 [Overview](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Overview)
