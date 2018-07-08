@@ -23,7 +23,7 @@ of June 8, 2018. That being said, NFSv3 dates back to June 1995 and the
 Linux kernel v2.6 dates back to December 2003, so most modern systems
 shouldn't encounter this race condition.)
 
-ATTR: The use of `os.open()` in conjunction with the `os.O_EXCL`
+The use of `os.open()` in conjunction with the `os.O_EXCL`
 flag in order to prevent the race condition, as well as the background
 information for the above writeup on this situation, is based on
 [Adam Dinwoodie](https://stackoverflow.com/users/220155/me-and) (username `me_and`)'s answer to [this Stack
