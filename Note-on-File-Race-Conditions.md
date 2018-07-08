@@ -26,6 +26,5 @@ shouldn't encounter this race condition.)
 ATTR: The practice of using os.open() in conjunction with the os.O_EXCL
 flag in order to prevent the race condition, as well as the background
 information for the above writeup on this situation, was adapted from
-Adam Dinwoodie (username "me_and")'s answer to this Stack
-Overflow question: https://stackoverflow.com/questions/10978869
-Link to Adam's SO profile: https://stackoverflow.com/users/220155/me-and
+[Adam Dinwoodie](https://stackoverflow.com/users/220155/me-and) (username `me_and`)'s answer to [this Stack
+Overflow question](https://stackoverflow.com/questions/10978869).
