@@ -20,6 +20,8 @@
 
 * [Settings](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Settings)
 
+* [Customizing Your Own Demo](https://github.com/marbl/MetagenomeScope/wiki/Customizing-Your-Own-Demo)
+
 # Tutorial
 **(Work in progress)**
 
