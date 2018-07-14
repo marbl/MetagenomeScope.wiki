@@ -14,7 +14,7 @@ This repository contains a script included with the viewer interface
 interface with a customized demo dialog based on a directory of .db files
 created by MetagenomeScope's preprocessing script.
 
-## Options
+## Usage
 
 ```
 ./populate_demo.py [-h] -d DBDIRECTORY [-l LISTFILE] -i INDEXFILE [-o OUTPUTINDEXFILE]
