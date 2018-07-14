@@ -8,7 +8,7 @@
 
 * [Settings](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Settings)
 
-  * [Note on File Race Conditions](https://github.com/marbl/MetagenomeScope/wiki/Note-on-File-Race-Conditions)
+  * [Implementation Details for the "Overwrite" Option](https://github.com/marbl/MetagenomeScope/wiki/Implementation-Details-for-the-%22Overwrite%22-Option)
 
 # Viewer Interface
 
