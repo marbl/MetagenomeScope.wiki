@@ -6,7 +6,7 @@
 
 * [Building SPQR Functionality](https://github.com/marbl/MetagenomeScope/wiki/Building-SPQR-Functionality-for-the-Preprocessing-Script)
 
-* [Options](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Settings)
+* [Options](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Options)
 
   * [Implementation Details for the "Overwrite" Option](https://github.com/marbl/MetagenomeScope/wiki/Implementation-Details-for-the-%22Overwrite%22-Option)
 
