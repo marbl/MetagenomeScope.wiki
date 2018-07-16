@@ -4,7 +4,7 @@ Running `collate.py` will process an assembly graph file so that it can be visua
 
 ## Script output
 
-The script will always produce a `.db` file. Certain arguments (`-pg`, `-px`, `-nbdf`, `-sp`) can be passed to produce more output files; for a thorough description of these arguments, see the [command-line argument descriptions](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Settings/#command-line-argument-descriptions).
+The script will always produce a `.db` file. Certain arguments (`-pg`, `-px`, `-nbdf`, `-sp`) can be passed to produce more output files; for a thorough description of these arguments, see the [command-line argument descriptions](#command-line-argument-descriptions).
 
 The script will also generate a few types of auxiliary files containing various
 information about the structure of the assembly graph. These files are:
