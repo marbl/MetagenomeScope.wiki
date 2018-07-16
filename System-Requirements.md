@@ -1,6 +1,6 @@
 If you just want to generate layouts for the "standard mode" of MetagenomeScope (i.e. without using the `-spqr` option), you'll just need the [General Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements/#general-requirements) listed below.
 
-However, if you want to generate layouts for the SPQR "decomposition mode" of MetagenomeScope (i.e. using the `-spqr` command-line option), there are some extra system requirements you'll have to follow in order for the preprocessing script to work properly. In this case, you'll need **both** the [General Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements/#general-requirements) and [`-spqr` Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements/_edit#-spqr-requirements) listed below.
+However, if you want to generate layouts for the SPQR "decomposition mode" of MetagenomeScope (i.e. using the `-spqr` command-line option), there are some extra system requirements you'll have to follow in order for the preprocessing script to work properly. In this case, you'll need **both** the [General Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements/#general-requirements) and [`-spqr` Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements/#-spqr-requirements) listed below.
 
 ## General Requirements
 
