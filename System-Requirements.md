@@ -28,5 +28,7 @@ However, if you want to generate layouts for the SPQR "decomposition mode" of Me
   * The triangulation functionality provided by GTS is used by `sfdp` when generating layouts in the SPQR mode, in order to smooth things out.
   * If you don't want to install GTS, you can use the `-nt` argument to disable triangle smoothing in the SPQR mode. (This might make certain layouts in the SPQR mode appear more cluttered, though.)
 * [OGDF](http://www.ogdf.net/doku.php)
-  * OGDF is linked with the "SPQR script" (`graph_collator/spqr.cpp`) that is used by the preprocessing script to generate SPQR tree information. 
-  * If you're using a non-64-bit Linux system, you're going to need to compile your own binary of the SPQR script using the `Makefile` included in the root of MetagenomeScope. See the [installation page](https://github.com/marbl/MetagenomeScope/wiki/Installing-the-Preprocessing-Script/) of this wiki for information on downloading and building OGDF to do that.
+  * OGDF is linked with the "SPQR script" (`graph_collator/spqr.cpp`) that is used by the preprocessing script to generate SPQR tree information.
+  * Installation instructions are located [here](https://github.com/ogdf/ogdf/blob/master/doc/build.md).
+
+If you're not using a 64-bit Linux system, you're going to need to compile your own binary of the SPQR script using the `Makefile` included in the root of MetagenomeScope. See [this wiki page](https://github.com/marbl/MetagenomeScope/wiki/Building-SPQR-Functionality-for-the-Preprocessing-Script/) for information on how to do that.
