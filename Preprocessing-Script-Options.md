@@ -50,7 +50,7 @@ enabled).
 
 * `-i` The input assembly graph file to be used.
     * See the MetagenomeScope [README](https://github.com/marbl/MetagenomeScope) for an up-to-date list of input assembly graph filetypes supported.
-* `-o` The file prefix to be used for all files generated. As an example, given
+* `-o` The file prefix to be used for all files generated (with the exception of some SPQR files). As an example, given
   the argument
   `-o prefix`, the file `prefix.db` would be generated. If .gv and/or .xdot
   files are created (depending on the `-pg` or `-px` arguments, respectively),
