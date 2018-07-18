@@ -16,10 +16,17 @@ optional arguments:
                         input assembly graph filename (LastGraph, GFA, or
                         MetaCarvel GML)
   -o OUTPUTPREFIX, --outputprefix OUTPUTPREFIX
-                        output file prefix for .db and .xdot/.gv files
+                        output file prefix for .db files; also used for .gv
+                        and .xdot files (if -pg and -px are passed,
+                        respectively), and for _bicmps files (if -b is not
+                        passed but -spqr is passed) and _links files (if -spqr
+                        is passed)
   -d OUTPUTDIRECTORY, --outputdirectory OUTPUTDIRECTORY
                         directory in which all output files will be stored;
-                        defaults to current working directory
+                        defaults to current working directory (this directory
+                        will be created if it does not exist, but if the
+                        directory cannot be created then an error will be
+                        raised)
   -spqr, --computespqrdata
                         compute data for the SPQR "decomposition modes" in
                         MetagenomeScope; necessitates a few additional system
@@ -30,9 +37,8 @@ optional arguments:
   -px, --preservexdot   save all .xdot files generated for nontrivial
                         connected components
   -sp, --structuralpatterns
-                        create .txt files in the output directory containing
-                        node information for all structural patterns
-                        identified in the graph
+                        save .txt files containing node information for all
+                        structural patterns identified in the graph
   -w, --overwrite       overwrite output files
   -nt, --notriangulation
                         disable triangle smoothing in the SPQR mode (this
