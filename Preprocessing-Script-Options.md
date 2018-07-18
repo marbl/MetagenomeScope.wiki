@@ -1,6 +1,73 @@
-Running `collate.py` will process an assembly graph file so that it can be visualized, producing a SQLite3 `.db` file that can be loaded in the viewer interface to visualize the assembly graph. The syntax for invoking `collate.py` is:
+Running `collate.py` will process an assembly graph file so that it can be visualized, producing a SQLite3 `.db` file that can be loaded in the viewer interface to visualize the assembly graph.
 
-`./collate.py [-h] -i INPUTFILE -o OUTPUTPREFIX [-d OUTPUTDIRECTORY] [-pg] [-px] [-sp] [-w] [-b BICOMPONENTSFILE] [-ub USERBUBBLEFILE] [-ubl] [-up USERPATTERNFILE] [-upl]`
+## Usage
+```
+usage: collate.py [-h] -i INPUTFILE -o OUTPUTPREFIX [-d OUTPUTDIRECTORY]
+                  [-spqr] [-pg] [-px] [-sp] [-w] [-nt] [-b BICOMPONENTFILE]
+                  [-ub USERBUBBLEFILE] [-ubl] [-up USERPATTERNFILE] [-upl]
+                  [-nbdf]
+
+Prepares an assembly graph file for visualization, generating a database file
+that can be loaded in the MetagenomeScope viewer interface.
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -i INPUTFILE, --inputfile INPUTFILE
+                        input assembly graph filename (LastGraph, GFA, or
+                        MetaCarvel GML)
+  -o OUTPUTPREFIX, --outputprefix OUTPUTPREFIX
+                        output file prefix for .db and .xdot/.gv files
+  -d OUTPUTDIRECTORY, --outputdirectory OUTPUTDIRECTORY
+                        directory in which all output files will be stored;
+                        defaults to current working directory
+  -spqr, --computespqrdata
+                        compute data for the SPQR "decomposition modes" in
+                        MetagenomeScope; necessitates a few additional system
+                        requirements (see wiki for details)
+  -pg, --preservegv     save all .gv (DOT) files generated for nontrivial
+                        (i.e. containing more than one node, or at least one
+                        edge or node group) connected components
+  -px, --preservexdot   save all .xdot files generated for nontrivial
+                        connected components
+  -sp, --structuralpatterns
+                        create .txt files in the output directory containing
+                        node information for all structural patterns
+                        identified in the graph
+  -w, --overwrite       overwrite output files
+  -nt, --notriangulation
+                        disable triangle smoothing in the SPQR mode (this
+                        argument is only used if -spqr is pased)
+  -b BICOMPONENTFILE, --bicomponentfile BICOMPONENTFILE
+                        file containing bicomponent information for the
+                        assembly graph (this argument is only used if -spqr is
+                        passed; a file containing bicomponent information will
+                        be generated if -spqr is passed and this option is not
+                        passed)
+  -ub USERBUBBLEFILE, --userbubblefile USERBUBBLEFILE
+                        file describing pre-identified bubbles in the graph,
+                        in the format of MetaCarvel's bubbles.txt output: each
+                        line of the file is formatted as (source ID) (tab)
+                        (sink ID) (tab) (all node IDs in the bubble, including
+                        source and sink IDs, all separated by tabs)
+  -ubl, --userbubblelabelsused
+                        use node labels instead of IDs in the pre-identified
+                        bubbles file
+  -up USERPATTERNFILE, --userpatternfile USERPATTERNFILE
+                        file describing pre-identified miscellaneous
+                        structural patterns in the graph: each line of the
+                        file is formatted as (pattern type) (tab) (all node
+                        IDs in the pattern, all separated by tabs)
+  -upl, --userpatternlabelsused
+                        use node labels instead of IDs in the pre-identified
+                        misc. patterns file
+  -nbdf, --nobackfilldotfiles
+                        produces .gv (DOT) files without cluster "backfilling"
+                        for each nontrivial connected component in the graph;
+                        use of this argument doesn't impact the .db files
+                        produced by this script -- it just demonstrates the
+                        functionality in layout linearization provided by
+                        cluster "backfilling"
+```
 
 ## Script output
 
