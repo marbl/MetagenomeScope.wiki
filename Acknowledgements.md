@@ -39,7 +39,7 @@ See [the README](https://github.com/marbl/MetagenomeScope/blob/master/docs/READM
 ## Code Links
 
 There are a couple of locations throughout MetagenomeScope's source code
-(in addition to the places mentioned above) where the solution was based on an
+(in addition to the places mentioned above) where the solution was non-trivially based on an
 article or example. These places are marked in the source code with a comment
 including the string `CODELINK:`, and should all contain a URL to their
 original source.
