@@ -4,7 +4,7 @@ As mentioned in MetagenomeScope's README, you can host the viewer interface and 
 server. This will allow users to visualize these graphs (on the client side)
 simply by accessing your server through a web browser.
 
-In order to make a collection of .db files selectable via the "Demo .db"
+In order to make a collection of .db files selectable via the "Demo .db file"
 dialog in the viewer interface, you would need to modify the actual markup in
 `viewer/index.html` to include radio buttons in the demo dialog for selecting
 these exact files. Fortunately, we've created a script to do this for you!
