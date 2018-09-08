@@ -1,3 +1,5 @@
+This page describes the various libraries and programs used in MetagenomeScope's code.
+
 ## Preprocessing Script
 
 * [Graphviz](http://www.graphviz.org/) and [PyGraphviz](http://pygraphviz.github.io/)
