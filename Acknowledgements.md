@@ -12,6 +12,8 @@ This page describes the various libraries and programs used in MetagenomeScope's
   * Used to parse command-line arguments in `spqr.cpp`.
 * [pysqlite](https://github.com/ghaering/pysqlite)
   * Used to create [sqlite3](https://sqlite.org/) databases to be loaded in the viewer interface.
+* [pytest](https://docs.pytest.org/en/latest/) and [Travis-CI](https://travis-ci.org/)
+  * Used to test the preprocessing script.
 
 ## Viewer Interface
 * [sql.js](https://github.com/kripken/sql.js/)
