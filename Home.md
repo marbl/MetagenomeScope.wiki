@@ -2,10 +2,10 @@ Welcome to the MetagenomeScope wiki! This wiki is a work in progress, so if you 
 
 # About MetagenomeScope
 
-![Screenshot of MetagenomeScope's standard mode, zoomed in on a region of a biofilm assembly graph](https://user-images.githubusercontent.com/4177727/27416728-4c6297d8-56dd-11e7-9d89-472686c7a29e.png "Screenshot of MetagenomeScope's standard mode, zoomed in on a region of a biofilm assembly graph.")
+![Screenshot of MetagenomeScope's standard mode, showing a region of a biofilm assembly graph](https://user-images.githubusercontent.com/4177727/46389776-f1d63780-c688-11e8-82ae-13d58d6f4738.png "Screenshot of MetagenomeScope's standard mode, showing a region of a biofilm assembly graph.")
 
-MetagenomeScope is an interactive visualization tool designed for metagenomic sequence assembly
-graphs. The tool aims to display a semi-linearized,
+MetagenomeScope is an interactive visualization tool designed for metagenomic
+sequence assembly graphs. The tool aims to display a semi-linearized,
 hierarchical overview of the input graph while emphasizing the
 presence of certain structural patterns in the graph.
 
@@ -19,25 +19,32 @@ lay out each connected component of the graph.
 
 MetagenomeScope also contains a bunch of other features intended to simplify
 exploratory analysis of assembly graphs, including tools for scaffold
-visualization, path finishing, and
-[SPQR tree](https://en.wikipedia.org/wiki/SPQR_tree) decomposition.
+visualization, path finishing, and (optionally)
+[SPQR tree](https://en.wikipedia.org/wiki/SPQR_tree) decomposition of
+biconnected components in the graph.
 
 MetagenomeScope is composed of two main components:
 
 1. The **preprocessing script** (contained in the `graph_collator/` directory of
-   this repository), a Python and C++ script
-   that takes as input an assembly
+   this repository), a mostly Python script that takes as input an assembly
    graph file and produces a SQLite .db file that can be visualized in the
-   viewer interface. `collate.py` is the main script that needs to be run
-   here; it uses `spqr.cpp` to interface with OGDF to generate SPQR tree
-   decompositions.
-   This preprocessing step takes care of
-   graph layout, pattern detection, and SPQR tree generation.
-   Currently, this supports LastGraph
-   ([Velvet](https://www.ebi.ac.uk/~zerbino/velvet/)), GML
-   ([MetaCarvel](https://github.com/marbl/MetaCarvel)), and
-   [GFA](http://gfa-spec.github.io/GFA-spec/) input
-   files. Support for SPAdes FASTG files should be ready very soon, as well.
+   viewer interface. `collate.py` is the main script that needs to be run here.
+   This preprocessing step takes care of structural pattern detection,
+   graph layout, and (optionally) SPQR tree generation.
+   - Currently, this supports LastGraph ([Velvet](https://www.ebi.ac.uk/~zerbino/velvet/)),
+     GML ([MetaCarvel](https://github.com/marbl/MetaCarvel)), and
+     [GFA](http://gfa-spec.github.io/GFA-spec/) input files.
+     Support for SPAdes FASTG files should be ready very soon, as well.
+   - If the `-spqr` option is passed to `collate.py`, it uses the C++ code in
+     `spqr.cpp` to interface
+     with [OGDF](http://www.ogdf.net/doku.php) to generate SPQR tree decompositions of
+     biconnected components in the graph for MetagenomeScope's "decomposition
+     mode." Since this requires some C++ code to be compiled, the use of `-spqr` in
+     MetagenomeScope
+     necessitates a few extra system requirements. See
+     [this page](https://github.com/marbl/MetagenomeScope/wiki/Building-SPQR-Functionality-for-the-Preprocessing-Script)
+     on MetagenomeScope's wiki for more information on building SPQR
+     functionality for the preprocessing script.
    - See [this page](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements)
      on MetagenomeScope's wiki for information on the system requirements for
      the preprocessing script.
@@ -49,10 +56,11 @@ MetagenomeScope is composed of two main components:
    The viewer interface includes a "control panel" supporting various
    features for interacting with the graph.
    - Since MetagenomeScope's viewer interface is a client-side web application,
-     you can access it from **any modern web browser** (mobile browsers also
-     work, although using a desktop browser is generally recommended), either
-     locally (if the viewer interface code is downloaded on your computer) or
-     over HTTP/HTTPS (if the viewer interface code is hosted on a server).
+     you should be able to access it from most modern web browsers
+     (mobile browsers also work, although using a desktop browser is generally
+     recommended), either locally (if the viewer interface code is downloaded
+     on your computer) or over HTTP/HTTPS (if the viewer interface code is
+     hosted on a server).
 
 The bifurcated nature of the tool lends it a few advantages that have proved
 beneficial when analyzing large graphs:
