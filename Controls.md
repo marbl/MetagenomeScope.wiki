@@ -21,7 +21,9 @@ See the [Viewer Interface Overview](https://github.com/marbl/MetagenomeScope/wik
 
 ## Selected Elements
 
-As you select elements (nodes, edges, node groups/clusters) in the graph, they'll show up here. You can click each of these sections' headers to toggle a table showing all selected elements of a given type.
+As you select elements (nodes, edges, node groups/clusters) in the graph, they'll show up here. You can click each of these sections' headers to toggle a table showing all selected elements of a given type, as well as these elements' various properties.
+
+Note that, for LastGraph files, statistics are generated from the DNA sequences provided in the file. Since these sequences are at an offset (see Velvet's PDF manual [here](https://www.ebi.ac.uk/~zerbino/velvet/Manual.pdf) and Bandage's wiki [here](https://github.com/rrwick/Bandage/wiki/Assembler-differences#velvet) for more details), this may cause things like the GC content to be slightly off.
 
 ## Searching
 _Not supported in the decomposition modes._
