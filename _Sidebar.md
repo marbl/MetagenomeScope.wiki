@@ -15,7 +15,7 @@
 [Overview](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Overview)
 
 * [Controls](https://github.com/marbl/MetagenomeScope/wiki/Controls)
-  * [File Selection](https://github.com/marbl/MetagenomeScope/wiki/File-Selection-and-Setup)
+  * [File Selection and Setup](https://github.com/marbl/MetagenomeScope/wiki/File-Selection-and-Setup)
 
 * [Edge Scaling](https://github.com/marbl/MetagenomeScope/wiki/Edge-Scaling)
 
