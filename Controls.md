@@ -31,9 +31,11 @@ _Not supported in the decomposition modes._
 
 The `Collapse all Node Groups` button can be used to collapse or uncollapse all node groups in the currently drawn connected component. Its label and function (collapse all vs. uncollapse all) changes as you collapse or uncollapse node groups in the connected component.
 
-## Reduce all edges to straight lines
+## Straighten non-collapsed edges
 
-The `Reduce all edges to straight lines` button changes the styling on all edges in the graph to simple straight lines (with the exception of certain uncommon types of edges, e.g. [loops](https://en.wikipedia.org/wiki/Loop_(graph_theory))).
+The `Straighten non-collapsed edges` button changes the styling on all edges (outside of collapsed structural patterns) in the graph to simple straight lines (with the exception of certain uncommon types of edges, e.g. [loops](https://en.wikipedia.org/wiki/Loop_(graph_theory))).
+
+This can be useful for reducing edge occlusion, in uncommon cases where edges with different thicknesses are laid out in a way that covers other edges. See [#127](https://github.com/marbl/MetagenomeScope/issues/127) for an example of this -- ideally this wouldn't be a problem at all, but for the time being checking ambiguous regions with straightening is a defense against this.
 
 *Note* that this functionality is under development, and might not function perfectly (e.g. leaving some edges un-straightened) for certain cases.
 
