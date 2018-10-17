@@ -42,6 +42,10 @@ This page describes the various libraries and programs used in MetagenomeScope's
 
 See [the README](https://github.com/marbl/MetagenomeScope/blob/master/docs/README.md) in the `docs/` folder of this repository, where the code for the info site is stored.
 
+## Test Data
+
+See [the README](https://github.com/marbl/MetagenomeScope/blob/master/tests/README.md) in the `tests/` folder of this repository.
+
 ## Code Links
 
 There are a couple of locations throughout MetagenomeScope's source code
