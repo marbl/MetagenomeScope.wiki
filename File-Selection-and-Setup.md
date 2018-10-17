@@ -13,3 +13,11 @@ This button opens a file selection dialog which you can use to upload a .db file
 ## `Assembly info`: Display file information
 
 This button opens a dialog showing some basic information about the assembly graph file. Once you draw a connected component, this dialog will show some extra information about the number of nodes and edges in the currently drawn component.
+
+## `Settings`: View and update settings
+
+This button opens a dialog containing various settings in the viewer interface. See the [viewer interface settings](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Settings) page for details about these settings.
+
+## `Help`: Open up this wiki
+
+This button opens up the home page of the MetagenomeScope wiki in a new tab or window (see [this MDN article](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a) for details if you're interested).
