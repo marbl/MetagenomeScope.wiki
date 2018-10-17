@@ -20,6 +20,6 @@ This button opens a dialog containing various settings in the viewer interface. 
 
 ## `Help`: Open up this wiki
 
-This button opens up the home page of the MetagenomeScope wiki in a new tab or window. If clicking this button took you here and now you're reading this, hi! Hopefully this wiki helps you use MetagenomeScope -- if not, please feel free to [contact us](https://github.com/marbl/MetagenomeScope/wiki/Contact) for help.
+This button opens up the home page of the MetagenomeScope wiki in a new tab or window [1]. If clicking this button took you here and now you're reading this, hi! Hopefully this wiki helps you use MetagenomeScope -- if not, please feel free to [contact us](https://github.com/marbl/MetagenomeScope/wiki/Contact) for help.
 
-(Regarding whether a tab or a window will be opened from pressing this button -- see [this MDN article](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a)'s discussion of "`_blank`"  for details if you're interested).
+[1] Regarding whether a tab or a window will be opened from pressing this button -- see [this MDN article](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a)'s discussion of "`_blank`"  for details if you're interested.
