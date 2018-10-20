@@ -16,7 +16,7 @@
 
 * [Controls](https://github.com/marbl/MetagenomeScope/wiki/Controls)
   * [File Selection and Setup](https://github.com/marbl/MetagenomeScope/wiki/File-Selection-and-Setup)
-  * [Drawing a connected component](https://github.com/marbl/MetagenomeScope/wiki/Drawing-a-connected-component)
+  * [Drawing](https://github.com/marbl/MetagenomeScope/wiki/Drawing-a-connected-component)
   * [Selecting and Searching](https://github.com/marbl/MetagenomeScope/wiki/Selecting-and-Searching)
   * [Display Options](https://github.com/marbl/MetagenomeScope/wiki/Display-Options)
 
