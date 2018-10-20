@@ -1,4 +1,3 @@
-## Viewing Scaffolds
 _Not supported in the decomposition modes._
 
 You can use the `View Scaffolds` section of the control panel to visualize
