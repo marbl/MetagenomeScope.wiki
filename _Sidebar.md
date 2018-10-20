@@ -19,6 +19,11 @@
   * [Drawing](https://github.com/marbl/MetagenomeScope/wiki/Drawing-a-connected-component)
   * [Selecting and Searching](https://github.com/marbl/MetagenomeScope/wiki/Selecting-and-Searching)
   * [Display Options](https://github.com/marbl/MetagenomeScope/wiki/Display-Options)
+  * [Node Colorization](https://github.com/marbl/MetagenomeScope/wiki/Node-Colorization)
+  * [Viewing Scaffolds](https://github.com/marbl/MetagenomeScope/wiki/Viewing-Scaffolds)
+  * [Assembly Finishing](https://github.com/marbl/MetagenomeScope/wiki/Assembly-Finishing)
+  * [Exporting Graph View](https://github.com/marbl/MetagenomeScope/wiki/Exporting-Graph-View)
+  * [Test Layouts](https://github.com/marbl/MetagenomeScope/wiki/Test-Layouts)
 
 * [Edge Scaling](https://github.com/marbl/MetagenomeScope/wiki/Edge-Scaling)
 
