@@ -2,10 +2,10 @@ Running `collate.py` will process an assembly graph file so that it can be visua
 
 ## Usage
 ```
-usage: collate.py [-h] -i INPUTFILE -o OUTPUTPREFIX [-d OUTPUTDIRECTORY]
-                  [-spqr] [-pg] [-px] [-sp] [-w] [-nt] [-b BICOMPONENTFILE]
+usage: collate.py [-h] -i INPUTFILE -o OUTPUTPREFIX [-d OUTPUTDIRECTORY] [-w]
                   [-ub USERBUBBLEFILE] [-ubl] [-up USERPATTERNFILE] [-upl]
-                  [-nbdf]
+                  [-spqr] [-nt] [-b BICOMPONENTFILE] [-sp] [-pg] [-px] [-nbdf]
+                  [-npdf]
 
 Prepares an assembly graph file for visualization, generating a database file
 that can be loaded in the MetagenomeScope viewer interface.
@@ -16,63 +16,76 @@ optional arguments:
                         input assembly graph filename (LastGraph, GFA, or
                         MetaCarvel GML)
   -o OUTPUTPREFIX, --outputprefix OUTPUTPREFIX
-                        output file prefix for .db files; also used for .gv
-                        and .xdot files (if -pg and -px are passed,
-                        respectively), and for _bicmps files (if -b is not
-                        passed but -spqr is passed) and _links files (if -spqr
-                        is passed)
+                        output file prefix for .db files; also used for most
+                        auxiliary files
   -d OUTPUTDIRECTORY, --outputdirectory OUTPUTDIRECTORY
                         directory in which all output files will be stored;
                         defaults to current working directory (this directory
                         will be created if it does not exist, but if the
                         directory cannot be created then an error will be
                         raised)
+  -w, --overwrite       overwrite output files (if this isn't passed, and a
+                        non-auxiliary file would need to be overwritten, an
+                        error will be raised)
+  -ub USERBUBBLEFILE, --userbubblefile USERBUBBLEFILE
+                        file describing pre-identified bubbles in the graph,
+                        in the format of MetaCarvel's bubbles.txt output: each
+                        line of the file is formatted as (source ID) (tab)
+                        (sink ID) (tab) (all node IDs in the bubble, including
+                        source and sink IDs, all separated by tabs). See the
+                        MetaCarvel documentation for more details on this
+                        format.
+  -ubl, --userbubblelabelsused
+                        use node labels instead of IDs in the pre-identified
+                        bubbles file specified by -ub
+  -up USERPATTERNFILE, --userpatternfile USERPATTERNFILE
+                        file describing any pre-identified structural patterns
+                        in the graph: each line of the file is formatted as
+                        (pattern type) (tab) (all node IDs in the pattern, all
+                        separated by tabs). If (pattern type) is "Bubble" or
+                        "Frayed Rope", then the pattern will be represented in
+                        the visualization as a Bubble or Frayed Rope,
+                        respectively; otherwise, the pattern will be
+                        represented as a generic "misc. user-specified
+                        pattern," and colorized accordingly in the
+                        visualization.
+  -upl, --userpatternlabelsused
+                        use node labels instead of IDs in the pre-identified
+                        misc. patterns file specified by -up
   -spqr, --computespqrdata
                         compute data for the SPQR "decomposition modes" in
                         MetagenomeScope; necessitates a few additional system
                         requirements (see wiki for details)
-  -pg, --preservegv     save all .gv (DOT) files generated for nontrivial
-                        (i.e. containing more than one node, or at least one
-                        edge or node group) connected components
-  -px, --preservexdot   save all .xdot files generated for nontrivial
-                        connected components
-  -sp, --structuralpatterns
-                        save .txt files containing node information for all
-                        structural patterns identified in the graph
-  -w, --overwrite       overwrite output files
   -nt, --notriangulation
                         disable triangle smoothing in the SPQR mode (this
                         argument is only used if -spqr is pased)
   -b BICOMPONENTFILE, --bicomponentfile BICOMPONENTFILE
                         file containing bicomponent information for the
                         assembly graph (this argument is only used if -spqr is
-                        passed; a file containing bicomponent information will
-                        be generated if -spqr is passed and this option is not
-                        passed)
-  -ub USERBUBBLEFILE, --userbubblefile USERBUBBLEFILE
-                        file describing pre-identified bubbles in the graph,
-                        in the format of MetaCarvel's bubbles.txt output: each
-                        line of the file is formatted as (source ID) (tab)
-                        (sink ID) (tab) (all node IDs in the bubble, including
-                        source and sink IDs, all separated by tabs)
-  -ubl, --userbubblelabelsused
-                        use node labels instead of IDs in the pre-identified
-                        bubbles file
-  -up USERPATTERNFILE, --userpatternfile USERPATTERNFILE
-                        file describing pre-identified miscellaneous
-                        structural patterns in the graph: each line of the
-                        file is formatted as (pattern type) (tab) (all node
-                        IDs in the pattern, all separated by tabs)
-  -upl, --userpatternlabelsused
-                        use node labels instead of IDs in the pre-identified
-                        misc. patterns file
+                        passed, and is not required even in that case; the
+                        needed files will be generated if -spqr is passed and
+                        this option is not passed)
+  -sp, --structuralpatterns
+                        save .txt files containing node information for all
+                        structural patterns identified in the graph
+  -pg, --preservegv     save all .gv (DOT) files generated for nontrivial
+                        (i.e. containing more than one node, or at least one
+                        edge or node group) connected components
+  -px, --preservexdot   save all .xdot files generated for nontrivial
+                        connected components
   -nbdf, --nobackfilldotfiles
                         produces .gv (DOT) files without cluster "backfilling"
                         for each nontrivial connected component in the graph;
-                        use of this argument doesn't impact the .db files
+                        use of this argument doesn't impact the .db file
                         produced by this script -- it just demonstrates the
                         functionality in layout linearization provided by
                         cluster "backfilling"
+  -npdf, --nopatterndotfiles
+                        produces .gv (DOT) files without any structural
+                        pattern information embedded; as with -nbdf, this
+                        doesn't actually impact the .db file -- it just
+                        provides a frame of reference for the impact
+                        clustering can have on dot's layouts
 ```
 
 ## Script output
