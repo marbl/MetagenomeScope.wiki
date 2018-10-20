@@ -14,7 +14,7 @@
 
 [Overview](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Overview)
 
-* [Controls](https://github.com/marbl/MetagenomeScope/wiki/Controls)
+* Controls
   * [File Selection and Setup](https://github.com/marbl/MetagenomeScope/wiki/File-Selection-and-Setup)
   * [Drawing](https://github.com/marbl/MetagenomeScope/wiki/Drawing-a-connected-component)
   * [Selecting and Searching](https://github.com/marbl/MetagenomeScope/wiki/Selecting-and-Searching)
