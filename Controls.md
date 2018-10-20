@@ -1,12 +1,3 @@
-## Drawing
-
-The buttons here can be used to select and draw a [weakly connected component](http://mathworld.wolfram.com/WeaklyConnectedComponent.html) in the graph.
-
-Components are ordered by the number of nodes they contain: so component 1 will contain the most nodes, followed by component 2, and so on.
-
-The two "draw" buttons draw the component in either "standard" or "decomposition" mode. Additionally, the decomposition mode has two possible variations: implicit and explicit decomposition.
-See the [Viewer Interface Overview](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Overview#getting-started) page for a description of what these modes mean.
-
 ## Selected Elements
 
 As you select elements (nodes, edges, node groups/clusters) in the graph, they'll show up here. You can click each of these sections' headers to toggle a table showing all selected elements of a given type, as well as these elements' various properties.
