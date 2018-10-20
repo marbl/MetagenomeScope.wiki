@@ -18,6 +18,8 @@
   * [File Selection and Setup](https://github.com/marbl/MetagenomeScope/wiki/File-Selection-and-Setup)
   * [Drawing a connected component](https://github.com/marbl/MetagenomeScope/wiki/Drawing-a-connected-component)
   * [Selecting and Searching](https://github.com/marbl/MetagenomeScope/wiki/Selecting-and-Searching)
+  * [Display Options](https://github.com/marbl/MetagenomeScope/wiki/Display-Options)
+
 * [Edge Scaling](https://github.com/marbl/MetagenomeScope/wiki/Edge-Scaling)
 
 * [Settings](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Settings)
