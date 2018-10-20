@@ -1,0 +1,1 @@
+These controls can be used to download a screenshot of what's currently displayed on the screen in the graph. You can export the screenshot as either a PNG or JPG image.
