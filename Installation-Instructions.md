@@ -13,7 +13,9 @@ You can follow these instructions to get the preprocessing script up and running
 
 ## Fast Installation Instructions
 
-(Note that we recommend using a version of graphviz of at least `2.41.20170712.0019`; if your version is earlier, then some of the edge routings might look a bit off.)
+(Note that we recommend using a version of graphviz of at least `2.41.20170712.0019`; if your version is earlier, then some of the edge routings may look a bit off. However, everything else should be ok.)
+
+Also, these assume you have [pip](https://pypi.python.org/pypi/pip) and Python 2.7 installed.
 
 For Debian/Ubuntu Linux:
 ```bash
