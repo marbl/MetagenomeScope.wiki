@@ -6,7 +6,7 @@ You can follow these instructions to get the preprocessing script up and running
         1. Open a terminal window.
         2. Run `git clone https://github.com/marbl/MetagenomeScope.git`
     - *Option 2:* If you don't have `git` installed:
-        1. Download a .zip archive for the repository's source code from this link.
+        1. Download a .zip archive for the repository's source code from [this link](https://github.com/marbl/MetagenomeScope/archive/master.zip).
         2. Extract the contents of this .zip archive to somewhere on your machine.
 
    After you've completed this step, all of the files in this repository will be downloaded to your machine. This means that the preprocessing script will be located in the `graph_collator` directory of this repository. Similarly, the "viewer interface" will be located in the `viewer` directory of this repository.
