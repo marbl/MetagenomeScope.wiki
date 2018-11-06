@@ -11,6 +11,16 @@ You can follow these instructions to get the preprocessing script up and running
 
    After you've completed this step, all of the files in this repository will be downloaded to your machine. This means that the preprocessing script will be located in the `graph_collator` directory of this repository. Similarly, the "viewer interface" will be located in the `viewer` directory of this repository.
 
+## Fast Installation Instructions
+
+For Debian/Ubuntu Linux:
+```bash
+sudo apt-get install graphviz
+pip install pygraphviz numpy
+```
+
+## More Detailed Installation Instructions
+
 2. **Install required dependencies**:
 
     In order to get MetagenomeScope's preprocessing script running on your system, you will likely need to install a few other software dependencies (depending on what software is already installed on your system). See the [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements) page for an up-to-date list of all dependencies and instructions for installing them.
