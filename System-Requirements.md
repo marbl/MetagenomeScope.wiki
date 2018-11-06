@@ -20,6 +20,19 @@ However, if you want to generate layouts for the SPQR "decomposition mode" of Me
   * Depending on your system, it may be easiest to install PyGraphviz through [pip](https://pypi.python.org/pypi/pip) or another Python package manager.
   * From personal experience, I found that installing `pkg-config` before installing PyGraphviz helped resolve issues I had with importing it. If you're having trouble getting PyGraphviz installed, looking over the comments in [this issue](https://github.com/pygraphviz/pygraphviz/issues/54) in the PyGraphviz repository might be helpful.
 
+### Fast Installation
+
+(Note that we recommend using a version of graphviz of at least `2.41.20170712.0019`; if your version is earlier, then some of the edge routings may look a bit off. However, everything else should be ok.)
+
+Also, these assume you have [pip](https://pypi.python.org/pypi/pip) and Python 2.7 installed.
+
+For Debian/Ubuntu Linux:
+
+```bash
+sudo apt-get install graphviz
+pip install pygraphviz numpy
+```
+
 ## `-spqr` Requirements
 
 * The `sfdp` layout program contained in Graphviz
