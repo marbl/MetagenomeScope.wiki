@@ -13,7 +13,7 @@ You can follow these instructions to get the preprocessing script up and running
 
 ## Fast Installation Instructions
 
-(Note that we recommend using a version of graphviz after `2.41.20170712.0019`; if your version is earlier, then some of the edge routings might look a bit off.)
+(Note that we recommend using a version of graphviz of at least `2.41.20170712.0019`; if your version is earlier, then some of the edge routings might look a bit off.)
 
 For Debian/Ubuntu Linux:
 ```bash
