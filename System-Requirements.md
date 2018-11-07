@@ -21,9 +21,8 @@ However, if you want to generate layouts for the SPQR "decomposition mode" of Me
 
 ### Fast Installation
 
-(Note that we recommend using a version of Graphviz of at least `2.41.20170712.0019`; if your version is earlier, then some of the edge routings may look a bit off. However, everything else should be ok.)
-
-This assumes you have [pip](https://pypi.python.org/pypi/pip) and Python 2.7 installed.
+This ignores the Graphviz version, which (as mentioned above) might impact edge routings a bit.
+Also, this assumes you have [pip](https://pypi.python.org/pypi/pip) and Python 2.7 installed.
 
 For Debian/Ubuntu Linux:
 
