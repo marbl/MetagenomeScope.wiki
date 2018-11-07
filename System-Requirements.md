@@ -13,8 +13,9 @@ However, if you want to generate layouts for the SPQR "decomposition mode" of Me
 * [Graphviz](http://graphviz.org/), with the `dot` layout program installed
   * Using a version of at least `2.41.20170712.0019` is recommended (see
     [this issue](https://github.com/fedarko/MetagenomeScope/issues/235)
-    for details).
+    for details), but not required.
   * Download links and installation instructions are located [here](http://www.graphviz.org/download/).
+    * As this mentions, older versions of Graphviz are available through many package management systems. This can make installing Graphviz a bit easier, if you don't want to bother with building anything from source.
 * [PyGraphviz](https://pygraphviz.github.io/)
   * Installation instructions are located [here](https://pypi.python.org/pypi/pygraphviz).
   * Depending on your system, it may be easiest to install PyGraphviz through [pip](https://pypi.python.org/pypi/pip) or another Python package manager.
