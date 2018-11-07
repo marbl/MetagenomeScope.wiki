@@ -21,8 +21,6 @@ You can follow these instructions to get the preprocessing script up and running
 
     If any errors do get thrown, then a dependency was likely not installed on your machine correctly. Double-check that each of the main dependencies in [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements) has been installed properly. If you run into problems with this, feel free to [contact us](https://github.com/marbl/MetagenomeScope/wiki/Contact) and we'll try to help out.
 
-4. **Start using** the preprocessing script:
+**That's it!** MetagenomeScope's preprocessing script has now been installed on your machine. You can start using it to generate visualizations of your own sequence assembly graphs.
 
-    If you've gotten to this point, great! The preprocessing script has been installed on your machine. You can start generating visualizations of your own sequence assembly graphs using the preprocessing script.
-
-    There are a lot of options available for the preprocessing script, which are detailed [here](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Options). However, the only required options are `-i` (to specify an input assembly graph file) and `-o` (to specify an output .db file prefix).
+There are a lot of options available for the preprocessing script, which are detailed [here](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Options). However, the only required options are `-i` (to specify an input assembly graph file) and `-o` (to specify an output .db file prefix).
