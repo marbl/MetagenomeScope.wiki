@@ -5,17 +5,15 @@ However, if you want to generate layouts for the SPQR "decomposition mode" of Me
 ## General Requirements
 
 * [Python 2.7](https://www.python.org/)
+  * Other versions of Python 2.x should be ok, but Python 2.7 is recommended.
   * Installed by default with many systems. Installation instructions for Python (as well as instructions for checking
    to see if you already have Python installed) are located [here](https://wiki.python.org/moin/BeginnersGuide/Download).
-  * Other versions of Python 2.x should be ok, but Python 2.7 is recommended.
 * [NumPy](http://www.numpy.org/)
   * Installation instructions are located [here](https://www.scipy.org/scipylib/download.html).
 * [Graphviz](http://graphviz.org/), with the `dot` layout program installed
-  * Using a version of at least `2.41.20170712.0019` is recommended (see
-    [this issue](https://github.com/fedarko/MetagenomeScope/issues/235)
-    for details), but not required.
+  * Using a version of at least `2.41.20170712.0019` is recommended but not required.
+    * Using an older version might impact the quality of some edge routings a bit, as detailed in [this issue](https://github.com/ellson/MOTHBALLED-graphviz/issues/1255); however, this should only be a cosmetic imperfection.
   * Download links and installation instructions are located [here](http://www.graphviz.org/download/).
-    * As this mentions, older versions of Graphviz are available through many package management systems. This can make installing Graphviz a bit easier, if you don't want to bother with building anything from source.
 * [PyGraphviz](https://pygraphviz.github.io/)
   * Installation instructions are located [here](https://pypi.python.org/pypi/pygraphviz).
   * Depending on your system, it may be easiest to install PyGraphviz through [pip](https://pypi.python.org/pypi/pip) or another Python package manager.
