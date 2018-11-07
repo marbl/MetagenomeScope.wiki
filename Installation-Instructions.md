@@ -13,11 +13,7 @@ You can follow these instructions to get the preprocessing script up and running
 
 2. **Install required dependencies**:
 
-    In order to get MetagenomeScope's preprocessing script running on your system, you will likely need to install a few other software dependencies (depending on what software is already installed on your system). See the [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements) page for an up-to-date list of all dependencies and instructions for installing them.
-
-    Almost all of MetagenomeScope's preprocessing script is written in Python, so you shouldn't need to compile anything in order to start using it. Just installing the necessary dependencies (under "General Requirements" on the System Requirements page) should be enough.
-
-    However, if you want to use the preprocessing script to generate SPQR tree decompositions via the `-spqr` option, you will need to follow the instructions in the "`-spqr` Requirements" section of the System Requirements page. Note that this is *optional* -- following these instructions are only required if you want to create SPQR tree decompositions of your graphs.
+    In order to get MetagenomeScope's preprocessing script running on your system, you will likely need to install a few other software dependencies (depending on what software is already installed on your system). See the [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements) page for an up-to-date list of all dependencies and instructions for installing them. If this is your first time using Graphviz, just sticking to the "General Requirements" should be enough.
 
 3. **Verify** that the dependencies were correctly installed:
 
