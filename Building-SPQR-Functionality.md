@@ -16,17 +16,13 @@ in `graph_collator/spqr`) was compiled for 64-bit Linux systems. It should work
 for those, but for other operating systems you will need to compile the script
 to run on your particular system.
 
-MetagenomeScope provides a base [`Makefile`](https://github.com/marbl/MetagenomeScope/blob/master/Makefile) for compiling the SPQR script (it's located in the root directory of the repository), but you'll need to change at least a few variables in it depending on your system.
+MetagenomeScope provides a base [`Makefile`](https://github.com/marbl/MetagenomeScope/blob/master/Makefile) for compiling the SPQR script (it's located in the root directory of the repository). You can compile the SPQR script using the following command (replacing the values in brackets based on your system's installation of OGDF):
 
-Compiling the script involves three primary steps:
+```bash
+make IDIR=[include/ directory of OGDF] RDIR=[release/ directory of OGDF]
+```
 
-1. Modify the `OGDF_INCL` variable in `Makefile` to point to your include/ 
-   directory of OGDF.
-
-2. Modify the `OGDF_LINK` variable in `Makefile` to point to your _release/
-   directory of OGDF.
-
-3. Run `make` to compile the SPQR script.
-    * On Linux and Mac systems, this should be doable by just running `make` in the root directory of MetagenomeScope, assuming the aforementioned changes have been made.
-    * On Windows systems, something like CMake or Cygwin may be needed to run `make`. (I don't have enough experience with Windows to say, sorry; I'll try to test this out on a Windows system eventually.)
-    * You may also need to modify the `COMPILER` and `CFLAGS` variables in `Makefile` if you're using a different C++ compiler than g++.
+### Caveats
+  * On Windows systems, something like CMake or Cygwin may be needed to run `make`. (I don't have enough experience with Windows to say, sorry; I'll try to test this out on a Windows system eventually.)
+  * You may also need to modify the `COMPILER` and `CFLAGS` variables in `Makefile` if you need to use a different C++ compiler than g++.
+     * For reference, I ran into some trouble with this when compiling the script on macOS 10.13 (I kept getting an error for "undefined symbols for architecture x86_64"). Per a few Stack Overflow answers (notably [1](https://stackoverflow.com/a/7533380), [2](https://stackoverflow.com/a/19535525)) I ended up installing the `gcc49` package via [Homebrew](https://brew.sh/) and using `g++-4.9` instead of g++, which solved the problem.
