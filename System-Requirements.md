@@ -11,25 +11,13 @@ However, if you want to generate layouts for the SPQR "decomposition mode" of Me
 * [NumPy](http://www.numpy.org/)
   * Installation instructions are located [here](https://www.scipy.org/scipylib/download.html).
 * [Graphviz](http://graphviz.org/), with the `dot` layout program installed
-  * Using a version of at least `2.41.20170712.0019` is recommended but not required.
-    * Using an older version might impact the quality of some edge routings a bit, as detailed in [this issue](https://github.com/ellson/MOTHBALLED-graphviz/issues/1255); however, this should only be a cosmetic imperfection.
+  * Using version `2.38.0` or a version of at least `2.41.20170712.0019` is recommended but not required.
+    * Using a version in between `2.38.0` and `2.41.20170712.0019` might impact the quality of some edge routings a bit, as detailed in [this issue](https://github.com/ellson/MOTHBALLED-graphviz/issues/1255); however, this should only be a cosmetic imperfection.
   * Download links and installation instructions are located [here](http://www.graphviz.org/download/).
 * [PyGraphviz](https://pygraphviz.github.io/)
   * Installation instructions are located [here](https://pypi.python.org/pypi/pygraphviz).
   * Depending on your system, it may be easiest to install PyGraphviz through [pip](https://pypi.python.org/pypi/pip) or another Python package manager.
   * From personal experience, I found that installing `pkg-config` before installing PyGraphviz helped resolve issues I had with importing it. If you're having trouble getting PyGraphviz installed, looking over the comments in [this issue](https://github.com/pygraphviz/pygraphviz/issues/54) in the PyGraphviz repository might be helpful.
-
-### Fast Installation
-
-This ignores the Graphviz version, which (as mentioned above) might impact edge routings a bit.
-Also, this assumes you have [pip](https://pypi.python.org/pypi/pip) and Python 2.7 installed.
-
-For Debian/Ubuntu Linux:
-
-```bash
-sudo apt-get install graphviz
-pip install pygraphviz numpy
-```
 
 ## `-spqr` Requirements
 
