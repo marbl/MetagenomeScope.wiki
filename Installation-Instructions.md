@@ -20,6 +20,20 @@ cd MetagenomeScope
 python2.7 graph_collator/collate.py -i [input assembly graph location] -o [output file prefix]
 ```
 
+Here's how you'd go about installing the `-spqr` requirement of OGDF. This assumes you're still in the `MetagenomeScope` directory.
+
+```bash
+wget -O ogdf.zip http://amber-v7.cs.tu-dortmund.de/lib/exe/fetch.php/tech:ogdf.v2015.05.zip
+unzip ogdf.zip
+cd OGDF
+sh makeMakefile.sh
+# you can use the -j option here to parallelize this, if your system supports it
+make
+cd ..
+# Build SPQR script
+make spqr IDIR=OGDF/include/ RDIR=OGDF/_release/
+```
+
 The `mgsc` environment can be deactivated using `conda deactivate` when you're done with it. You can always activate the environment later to run MetagenomeScope's preprocessing script again.
 
 ## More detailed explanation of the above
