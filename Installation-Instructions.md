@@ -52,10 +52,10 @@ To make sure that the preprocessing script's dependencies were correctly install
 ```bash
 conda activate mgsc
 conda install pytest
-make test
+make generaltest
 ```
 
-Running `make test` shouldn't show any errors along the way. (After you've installed conda 
+Running `make generaltest` shouldn't show any errors along the way.
 
 If any errors do get thrown, then a dependency was likely not installed on your machine correctly. Double-check that each of the main dependencies in [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements) has been installed properly. If you run into problems with this, feel free to [contact us](https://github.com/marbl/MetagenomeScope/wiki/Contact) and we'll try to help out.
 
