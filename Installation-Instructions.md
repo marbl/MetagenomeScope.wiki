@@ -24,7 +24,7 @@ The `mgsc` environment can be deactivated using `conda deactivate` when you're d
 
 ## More detailed explanation of the above
 
-### 1. Clone this repository to your machine:
+### 1. Clone this repository to your machine
 
 - *Option 1:* If you have [`git`](https://git-scm.com/) installed on your machine:
     1. Open a terminal window.
@@ -35,7 +35,7 @@ The `mgsc` environment can be deactivated using `conda deactivate` when you're d
 
 After you've completed this step, all of the files in this repository will be downloaded to your machine. This means that the preprocessing script will be located in the `graph_collator` directory of this repository. Similarly, the "viewer interface" will be located in the `viewer` directory of this repository.
 
-### 2. Install required dependencies:
+### 2. Install required dependencies
 
 In order to get MetagenomeScope's preprocessing script running on your system, you will likely need to install a few other software dependencies (depending on what software is already installed on your system). See the [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements) page for an up-to-date list of all dependencies. If this is your first time using MetagenomeScope, just sticking to the "General Requirements" should be enough.
 
@@ -45,7 +45,7 @@ Although you have many options for installing these dependencies (e.g. using `pi
 conda create -n mgsc python=2.7 numpy graphviz=2.38.0 pygraphviz
 ```
 
-### _Optional:_ Verify that the dependencies were correctly installed:
+### _Optional:_ Verify that the dependencies were correctly installed
 
 To make sure that the preprocessing script's dependencies were correctly installed on your system, you can run MetagenomeScope's tests using the following commands:
 
