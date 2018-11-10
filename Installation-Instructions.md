@@ -1,26 +1,69 @@
 You can follow these instructions to get the preprocessing script up and running on your machine. (If you just want to try out the visualization side of the tool without installing anything just yet, you can access a demo of MetagenomeScope's viewer interface at [mgsc.umiacs.io](http://mgsc.umiacs.io/).)
 
-1. **Clone this repository** to your machine:
+## If you're in a hurry
 
-    - *Option 1:* If you have [`git`](https://git-scm.com/) installed on your machine:
-        1. Open a terminal window.
-        2. Run `git clone https://github.com/marbl/MetagenomeScope.git`
-    - *Option 2:* If you don't have `git` installed:
-        1. Download a .zip archive for the repository's source code from [this link](https://github.com/marbl/MetagenomeScope/archive/master.zip).
-        2. Extract the contents of this .zip archive to somewhere on your machine.
+This assumes you have [git](https://git-scm.com/) and [conda](https://conda.io/docs/) installed on your system.
+Also, this only installs the general requirements, so if you want to use the `-spqr` option you'll have to install those options separately.
 
-   After you've completed this step, all of the files in this repository will be downloaded to your machine. This means that the preprocessing script will be located in the `graph_collator` directory of this repository. Similarly, the "viewer interface" will be located in the `viewer` directory of this repository.
+```bash
+git clone https://github.com/marbl/MetagenomeScope.git
+conda create -n mgsc python=2.7 numpy graphviz=2.38.0 pygraphviz
+```
 
-2. **Install required dependencies**:
+Now, here's an example of generating a .db file that can be visualized in the [MetagenomeScope viewer interface](https://mgsc.umiacs.io/). This assumes you're still in the same location as you were in the previous step.
 
-    In order to get MetagenomeScope's preprocessing script running on your system, you will likely need to install a few other software dependencies (depending on what software is already installed on your system). See the [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements) page for an up-to-date list of all dependencies and instructions for installing them. If this is your first time using Graphviz, just sticking to the "General Requirements" should be enough.
+```bash
+conda activate mgsc
+cd MetagenomeScope
+python2.7 graph_collator/collate.py -i [input assembly graph location] -o [output file prefix]
+```
 
-3. **Verify** that the dependencies were correctly installed:
+The `mgsc` environment can be deactivated using `conda deactivate` when you're done with it. You can always activate the environment later to run MetagenomeScope's preprocessing script again.
 
-    To make sure that the preprocessing script's dependencies were correctly installed on your system, navigate to the root directory of the repository in the terminal and run `make test`. This shouldn't show any errors along the way.
+## More detailed explanation of the above
 
-    If any errors do get thrown, then a dependency was likely not installed on your machine correctly. Double-check that each of the main dependencies in [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements) has been installed properly. If you run into problems with this, feel free to [contact us](https://github.com/marbl/MetagenomeScope/wiki/Contact) and we'll try to help out.
+### 1. Clone this repository to your machine:
 
-**That's it!** MetagenomeScope's preprocessing script has now been installed on your machine. You can start using it to generate visualizations of your own sequence assembly graphs.
+- *Option 1:* If you have [`git`](https://git-scm.com/) installed on your machine:
+    1. Open a terminal window.
+    2. Run `git clone https://github.com/marbl/MetagenomeScope.git`
+- *Option 2:* If you don't have `git` installed:
+    1. Download a .zip archive for the repository's source code from [this link](https://github.com/marbl/MetagenomeScope/archive/master.zip).
+    2. Extract the contents of this .zip archive to somewhere on your machine.
+
+After you've completed this step, all of the files in this repository will be downloaded to your machine. This means that the preprocessing script will be located in the `graph_collator` directory of this repository. Similarly, the "viewer interface" will be located in the `viewer` directory of this repository.
+
+### 2. Install required dependencies:
+
+In order to get MetagenomeScope's preprocessing script running on your system, you will likely need to install a few other software dependencies (depending on what software is already installed on your system). See the [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements) page for an up-to-date list of all dependencies. If this is your first time using MetagenomeScope, just sticking to the "General Requirements" should be enough.
+
+Although you have many options for installing these dependencies (e.g. using `pip`, or through building things from source), it's probably easiest to install all of the general requirements through [conda](https://conda.io/docs/). The following command will create a conda environment called `mgsc` that contains all of the general requirements:
+
+```bash
+conda create -n mgsc python=2.7 numpy graphviz=2.38.0 pygraphviz
+```
+
+### _Optional:_ Verify that the dependencies were correctly installed:
+
+To make sure that the preprocessing script's dependencies were correctly installed on your system, you can run MetagenomeScope's tests using the following commands:
+
+```bash
+conda activate mgsc
+conda install pytest
+make test
+```
+
+Running `make test` shouldn't show any errors along the way. (After you've installed conda 
+
+If any errors do get thrown, then a dependency was likely not installed on your machine correctly. Double-check that each of the main dependencies in [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements) has been installed properly. If you run into problems with this, feel free to [contact us](https://github.com/marbl/MetagenomeScope/wiki/Contact) and we'll try to help out.
+
+### That's it!
+
+MetagenomeScope's preprocessing script has now been installed on your machine. You can start using it to generate visualizations of your own sequence assembly graphs, by running the following command from within your `MetagenomeScope` directory (assuming you've first activated the `mgsc` environment via something like `conda activate mgsc`):
+
+```bash
+python2.7 graph_collator/collate.py -i [input assembly graph location] -o [output file prefix]
+```
+(If you want, you can add the `MetagenomeScope/graph_collator` location to your `PATH` variable, which will let you directly run collate.py from any directory on your system.)
 
 There are a lot of options available for the preprocessing script, which are detailed [here](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Options). However, the only required options are `-i` (to specify an input assembly graph file) and `-o` (to specify an output .db file prefix).
