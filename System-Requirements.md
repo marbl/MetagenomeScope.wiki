@@ -35,7 +35,7 @@ pip install pygraphviz numpy
 
 * The `sfdp` layout program contained in Graphviz
   * `sfdp` should usually be installed by default with Graphviz, fortunately.
-* The GTS library (`libgts-dev` on Debian/Ubuntu systems)
+* _Optional:_ The GTS library (`libgts-dev` on Debian/Ubuntu systems)
   * The triangulation functionality provided by GTS is used by `sfdp` when generating layouts in the SPQR mode, in order to smooth things out.
   * If you don't want to install GTS, you can pass the `-nt` flag to the preprocessing script to disable triangle smoothing in the SPQR mode. (This might make certain layouts in the SPQR mode appear more cluttered, though.)
 * [OGDF](http://www.ogdf.net/doku.php)
