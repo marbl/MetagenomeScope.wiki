@@ -2,6 +2,8 @@ If you just want to generate layouts for the "standard mode" of MetagenomeScope 
 
 However, if you want to generate layouts for the SPQR "decomposition mode" of MetagenomeScope (i.e. using the `-spqr` command-line option), there are some extra system requirements you'll have to follow in order for the preprocessing script to work properly. In this case, you'll need **both** the [General Requirements](#general-requirements) and [`-spqr` Requirements](#-spqr-requirements) listed below.
 
+These lists include some links to installation instructions, if you want to install them one-at-a-time. See the [Installation Instructions](https://github.com/marbl/MetagenomeScope/wiki/Installation-Instructions) page for instructions for installing all of the general requirements at once via [conda](https://conda.io/docs/), which is recommended.
+
 ## General Requirements
 
 * [Python 2.7](https://www.python.org/)
