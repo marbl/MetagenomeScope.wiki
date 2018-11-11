@@ -28,6 +28,7 @@ These lists include some links to installation instructions, if you want to inst
 * _Optional:_ The GTS library (`libgts-dev` on Debian/Ubuntu systems)
   * The triangulation functionality provided by GTS is used by `sfdp` when generating layouts in the SPQR mode, in order to smooth things out.
   * If you don't want to install GTS, you can pass the `-nt` flag to the preprocessing script to disable triangle smoothing in the SPQR mode. (This might make certain layouts in the SPQR mode appear more cluttered, though.)
+  * See [this GitHub thread] for information about installing GTS for use with Graphviz.
 * [OGDF](http://www.ogdf.net/doku.php)
   * OGDF is linked with the "SPQR script" (`graph_collator/spqr.cpp`) that is used by the preprocessing script to generate SPQR tree information.
   * Installation instructions are located [here](https://github.com/ogdf/ogdf/blob/master/doc/build.md).
