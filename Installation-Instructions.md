@@ -103,8 +103,8 @@ If that all went successfully, congrats! You can now use the `-spqr` option in M
 To make sure that the preprocessing script's dependencies were correctly installed on your system, you can run MetagenomeScope's tests using the following commands:
 
 ```bash
-# Depending on your system and shell, you may have to use different syntax for activating the environment
-# (e.g. "conda activate mgsc" or "activate mgsc").
+# Depending on your system and shell, you may have to use different syntax
+# for activating the environment (e.g. "conda activate mgsc" or "activate mgsc").
 source activate mgsc
 conda install pytest
 make generaltest
