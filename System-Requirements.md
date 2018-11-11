@@ -33,4 +33,4 @@ These lists include some links to installation instructions, if you want to inst
   * OGDF is linked with the "SPQR script" (`graph_collator/spqr.cpp`) that is used by the preprocessing script to generate SPQR tree information.
   * Installation instructions are located [here](https://github.com/ogdf/ogdf/blob/master/doc/build.md).
 
-If you're not using a 64-bit Linux system, you're going to need to compile your own binary of the SPQR script using the `Makefile` included in the root of MetagenomeScope. See [this wiki page](https://github.com/marbl/MetagenomeScope/wiki/Building-SPQR-Functionality-for-the-Preprocessing-Script/) for information on how to do that.
+If you're not using a 64-bit Linux system, you're going to need to compile your own binary of the SPQR script using the `Makefile` included in the root of MetagenomeScope. See the [Installation Instructions](https://github.com/marbl/MetagenomeScope/wiki/Installation-Instructions) page for information on how to do that.
