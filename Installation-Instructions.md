@@ -14,7 +14,7 @@ conda create -n mgsc python=2.7 numpy graphviz=2.38.0 pygraphviz
 
 ### _Optional:_ Install OGDF, for the [`-spqr` Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements#-spqr-requirements)
 
-This assumes you're still in the `MetagenomeScope` directory.
+This assumes you're still in the `MetagenomeScope` directory. Also note that this doesn't take care of installing GTS or `sfdp`, so you'll need to make sure these are installed before building the SPQR script.
 
 ```bash
 wget -O ogdf.zip http://amber-v7.cs.tu-dortmund.de/lib/exe/fetch.php/tech:ogdf.v2015.05.zip
