@@ -22,8 +22,6 @@ cd MetagenomeScope
 python2.7 graph_collator/collate.py -i [input assembly graph location] -o [output file prefix]
 ```
 
-The `mgsc` environment can be deactivated using `source deactivate` (or `deactivate`, [if you're on Windows](https://conda.io/docs/user-guide/tasks/manage-environments.html#deactivating-an-environment)) when you're done with it. You can always activate the environment later to run MetagenomeScope's preprocessing script again.
-
 ### _Optional:_ Install OGDF and Build SPQR Script
 
 This assumes you're still in the `MetagenomeScope` directory. Also note that this doesn't take care of installing GTS or `sfdp`, so you'll need to make sure these are installed before building the SPQR script.
