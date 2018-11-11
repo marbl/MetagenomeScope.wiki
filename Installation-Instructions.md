@@ -12,7 +12,7 @@ git clone https://github.com/marbl/MetagenomeScope.git
 conda create -n mgsc python=2.7 numpy graphviz=2.38.0 pygraphviz
 ```
 
-### _Optional:_ Install OGDF, for the [`-spqr` Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements#-spqr-requirements)
+### _Optional:_ Install OGDF and Build SPQR Script
 
 This assumes you're still in the `MetagenomeScope` directory. Also note that this doesn't take care of installing GTS or `sfdp`, so you'll need to make sure these are installed before building the SPQR script.
 
@@ -38,7 +38,6 @@ cd MetagenomeScope
 python2.7 graph_collator/collate.py -i [input assembly graph location] -o [output file prefix]
 ```
 
-
 The `mgsc` environment can be deactivated using `conda deactivate` when you're done with it. You can always activate the environment later to run MetagenomeScope's preprocessing script again.
 
 ## More detailed explanation of the above
@@ -54,7 +53,7 @@ The `mgsc` environment can be deactivated using `conda deactivate` when you're d
 
 After you've completed this step, all of the files in this repository will be downloaded to your machine. This means that the preprocessing script will be located in the `graph_collator` directory of this repository. Similarly, the "viewer interface" will be located in the `viewer` directory of this repository.
 
-### 2. Install general requirements
+### 2. Install [General Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements#general-requirements)
 
 In order to get MetagenomeScope's preprocessing script running on your system, you will likely need to install a few other software dependencies (depending on what software is already installed on your system). See the [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements) page for an up-to-date list of all dependencies. If this is your first time using MetagenomeScope, just sticking to the "General Requirements" should be enough.
 
@@ -64,9 +63,9 @@ Although you have many options for installing these dependencies (e.g. using `pi
 conda create -n mgsc python=2.7 numpy graphviz=2.38.0 pygraphviz
 ```
 
-### _Optional:_ Install `-spqr` requirements
+### _Optional:_ Install OGDF and Build SPQR Script
 
-If you want to generate and visualize SPQR tree decompositions of the biconnected components within your assembly graphs (via the `-spqr` option of MetagenomeScope's preprocessing script), there are a few extra requirements you'll need to install. You can use the following commands to do this.
+If you want to generate and visualize SPQR tree decompositions of the biconnected components within your assembly graphs (via the `-spqr` option of MetagenomeScope's preprocessing script), there are a few extra requirements you'll need to install. This section details installing OGDF and then building the SPQR script; note that this section currently doesn't focus on the other [`-spqr` Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements#-spqr-requirements), so you should install those before doing this.
 
 First, let's download OGDF. These commands will download OGDF to a directory (named `OGDF`) inside your current working directory, so make sure to navigate to where you want this directory to be installed before running these commands (although if you want you can move the `OGDF` directory using `mv` afterward, so it's not a huge deal).
  
@@ -92,9 +91,9 @@ Now we've built OGDF, and we're ready to build the SPQR script. Navigate to the 
 make spqr IDIR=[OGDF/include/] RDIR=[OGDF/_release/]
 ```
 
-If that all went successfully, congrats! You can now start using the `-spqr` option in MetagenomeScope's preprocessing script.
+If that all went successfully, congrats! You can now use the `-spqr` option in MetagenomeScope's preprocessing script.
 
-### _Optional:_ Verify that the dependencies were correctly installed
+### _Optional:_ Verify that the requirements were correctly installed
 
 To make sure that the preprocessing script's dependencies were correctly installed on your system, you can run MetagenomeScope's tests using the following commands:
 
@@ -102,9 +101,11 @@ To make sure that the preprocessing script's dependencies were correctly install
 conda activate mgsc
 conda install pytest
 make generaltest
+# Optional -- will fail if the -spqr Requirements haven't been installed
+make spqrtest
 ```
 
-Running `make generaltest` shouldn't show any errors along the way.
+(For reference, you can also run `make test` to run both the general and SPQR tests.)
 
 If any errors do get thrown, then a dependency was likely not installed on your machine correctly. Double-check that each of the main dependencies in [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements) has been installed properly. If you run into problems with this, feel free to [contact us](https://github.com/marbl/MetagenomeScope/wiki/Contact) and we'll try to help out.
 
