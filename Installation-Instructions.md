@@ -1,6 +1,6 @@
 You can follow these instructions to get the preprocessing script up and running on your machine. (If you just want to try out the visualization side of the tool without installing anything just yet, you can access a demo of MetagenomeScope's viewer interface at [mgsc.umiacs.io](http://mgsc.umiacs.io/).)
 
-Note that these instructions are intended to be used for a terminal on a Linux or macOS system. If you're using Windows, a few things will be slightly different -- plans for a Windows version of this page are in development, sorry. ([Let us know](https://github.com/marbl/MetagenomeScope/wiki/Contact) if you have any questions about installing this on Windows in the meantime.)
+**Note that these instructions are mostly intended for use for a terminal on a Linux or macOS system.** If you're using Windows, a few things will be slightly different -- plans for a Windows version of this page are in development, sorry. ([Let us know](https://github.com/marbl/MetagenomeScope/wiki/Contact) if you have any questions about installing this on Windows in the meantime.)
 
 ## If you're in a hurry
 
