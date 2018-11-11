@@ -33,12 +33,12 @@ make spqr IDIR=OGDF/include/ RDIR=OGDF/_release/
 Here's an example of generating a .db file that can be visualized in the [MetagenomeScope viewer interface](https://mgsc.umiacs.io/). This assumes you're still in the same location as you were in the previous step.
 
 ```bash
-conda activate mgsc
+source activate mgsc
 cd MetagenomeScope
 python2.7 graph_collator/collate.py -i [input assembly graph location] -o [output file prefix]
 ```
 
-The `mgsc` environment can be deactivated using `conda deactivate` when you're done with it. You can always activate the environment later to run MetagenomeScope's preprocessing script again.
+The `mgsc` environment can be deactivated using `source deactivate` (or `deactivate`, [if you're on Windows](https://conda.io/docs/user-guide/tasks/manage-environments.html#deactivating-an-environment)) when you're done with it. You can always activate the environment later to run MetagenomeScope's preprocessing script again.
 
 ## More detailed explanation of the above
 
@@ -111,7 +111,7 @@ If any errors do get thrown, then a dependency was likely not installed on your 
 
 ### That's it!
 
-MetagenomeScope's preprocessing script has now been installed on your machine. You can start using it to generate visualizations of your own sequence assembly graphs, by running the following command from within your `MetagenomeScope` directory (assuming you've first activated the `mgsc` environment via something like `conda activate mgsc`):
+MetagenomeScope's preprocessing script has now been installed on your machine. You can start using it to generate visualizations of your own sequence assembly graphs, by running the following command from within your `MetagenomeScope` directory (assuming you've first activated the `mgsc` environment):
 
 ```bash
 python2.7 graph_collator/collate.py -i [input assembly graph location] -o [output file prefix]
