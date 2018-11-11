@@ -65,6 +65,8 @@ conda create -n mgsc python=2.7 numpy graphviz=2.38.0 pygraphviz
 
 If you want to generate and visualize SPQR tree decompositions of the biconnected components within your assembly graphs (via the `-spqr` option of MetagenomeScope's preprocessing script), there are a few extra requirements you'll need to install. This section details installing OGDF and then building the SPQR script; note that this section currently doesn't focus on the other [`-spqr` Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements#-spqr-requirements), so you should install those before doing this.
 
+Also, it's worth noting that the version of the SPQR script contained in MetagenomeScope's `graph_collator/` directory was compiled for a 64-bit Linux system. So, for other operating systems, you'll probably need to build this script yourself (which we show how to do in this section).
+
 First, let's download OGDF. These commands will download OGDF to a directory (named `OGDF`) inside your current working directory, so make sure to navigate to where you want this directory to be installed before running these commands (although if you want you can move the `OGDF` directory using `mv` afterward, so it's not a huge deal).
  
 ```bash
@@ -90,6 +92,11 @@ make spqr IDIR=[OGDF/include/] RDIR=[OGDF/_release/]
 ```
 
 If that all went successfully, congrats! You can now use the `-spqr` option in MetagenomeScope's preprocessing script.
+
+#### Caveats in this process
+  * On Windows systems, something like CMake or Cygwin may be needed to run `make`. (I don't have enough experience with Windows to say, sorry; I'll try to test this out on a Windows system eventually.)
+  * You may also need to modify the `COMPILER` and `CFLAGS` variables in `Makefile` if you need to use a different C++ compiler than g++.
+     * For reference, I ran into some trouble with this when compiling the script on macOS 10.13 (I kept getting an error for "undefined symbols for architecture x86_64"). Per a few Stack Overflow answers (notably [1](https://stackoverflow.com/a/7533380), [2](https://stackoverflow.com/a/19535525)) I ended up installing the `gcc49` package via [Homebrew](https://brew.sh/) and using `g++-4.9` instead of g++, which solved the problem.
 
 ### _Optional:_ Verify that the requirements were correctly installed
 
