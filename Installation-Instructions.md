@@ -26,7 +26,7 @@ Here's how you'd go about installing the `-spqr` requirement of OGDF. This assum
 wget -O ogdf.zip http://amber-v7.cs.tu-dortmund.de/lib/exe/fetch.php/tech:ogdf.v2015.05.zip
 unzip ogdf.zip
 cd OGDF
-sh makeMakefile.sh
+bash makeMakefile.sh
 # you can use the -j option here to parallelize this, if your system supports it
 make
 cd ..
