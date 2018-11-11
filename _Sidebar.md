@@ -3,7 +3,6 @@
 [Overview](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Overview)
   * [Installation Instructions](https://github.com/marbl/MetagenomeScope/wiki/Installation-Instructions)
     * [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements)
-    * [Building SPQR Functionality (optional)](https://github.com/marbl/MetagenomeScope/wiki/Building-SPQR-Functionality)
 
 * [Options](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Options)
 
