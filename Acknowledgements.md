@@ -6,6 +6,8 @@ This page describes the various libraries and programs used in MetagenomeScope's
   * In particular, the `dot` and `sfdp` layout programs are used.
 * [NumPy](http://www.numpy.org/)
   * Used to calculate percentiles during edge thickness scaling.
+* [MetaCarvel](https://github.com/marbl/MetaCarvel)
+  * MetagenomeScope's version of `spqr.cpp` was derived from MetaCarvel's version of `spqr.cpp`.
 * [OGDF](http://www.ogdf.net/doku.php)
   * Used to construct SPQR trees.
 * [cmdline.h](https://github.com/tanakh/cmdline)
