@@ -4,23 +4,17 @@ Note that these instructions are intended to be used for a terminal on a Linux o
 
 ## If you're in a hurry
 
+### Install [General Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements#general-requirements)
 These commands assume you have [git](https://git-scm.com/) and [conda](https://conda.io/docs/) installed on your system.
-Also, this only installs the general requirements, so if you want to use the `-spqr` option you'll have to install those options separately.
 
 ```bash
 git clone https://github.com/marbl/MetagenomeScope.git
 conda create -n mgsc python=2.7 numpy graphviz=2.38.0 pygraphviz
 ```
 
-Now, here's an example of generating a .db file that can be visualized in the [MetagenomeScope viewer interface](https://mgsc.umiacs.io/). This assumes you're still in the same location as you were in the previous step.
+### _Optional:_ Install OGDF, for the [`-spqr` Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements#-spqr-requirements)
 
-```bash
-conda activate mgsc
-cd MetagenomeScope
-python2.7 graph_collator/collate.py -i [input assembly graph location] -o [output file prefix]
-```
-
-Here's how you'd go about installing the `-spqr` requirement of OGDF. This assumes you're still in the `MetagenomeScope` directory.
+This assumes you're still in the `MetagenomeScope` directory.
 
 ```bash
 wget -O ogdf.zip http://amber-v7.cs.tu-dortmund.de/lib/exe/fetch.php/tech:ogdf.v2015.05.zip
@@ -33,6 +27,17 @@ cd ..
 # Build SPQR script
 make spqr IDIR=OGDF/include/ RDIR=OGDF/_release/
 ```
+
+### Example Usage: How to generate a .db file
+
+Here's an example of generating a .db file that can be visualized in the [MetagenomeScope viewer interface](https://mgsc.umiacs.io/). This assumes you're still in the same location as you were in the previous step.
+
+```bash
+conda activate mgsc
+cd MetagenomeScope
+python2.7 graph_collator/collate.py -i [input assembly graph location] -o [output file prefix]
+```
+
 
 The `mgsc` environment can be deactivated using `conda deactivate` when you're done with it. You can always activate the environment later to run MetagenomeScope's preprocessing script again.
 
@@ -49,15 +54,45 @@ The `mgsc` environment can be deactivated using `conda deactivate` when you're d
 
 After you've completed this step, all of the files in this repository will be downloaded to your machine. This means that the preprocessing script will be located in the `graph_collator` directory of this repository. Similarly, the "viewer interface" will be located in the `viewer` directory of this repository.
 
-### 2. Install required dependencies
+### 2. Install general requirements
 
 In order to get MetagenomeScope's preprocessing script running on your system, you will likely need to install a few other software dependencies (depending on what software is already installed on your system). See the [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements) page for an up-to-date list of all dependencies. If this is your first time using MetagenomeScope, just sticking to the "General Requirements" should be enough.
 
-Although you have many options for installing these dependencies (e.g. using `pip`, or through building things from source), it's probably easiest to install all of the general requirements through [conda](https://conda.io/docs/). The following command will create a conda environment called `mgsc` that contains all of the general requirements:
+Although you have many options for installing these dependencies (e.g. using `pip`, or through building things from source), it's probably easiest to install all of the general requirements through [conda](https://conda.io/docs/). Once you've installed conda on your system, the following command will create a conda environment called `mgsc` that contains all of the general requirements:
 
 ```bash
 conda create -n mgsc python=2.7 numpy graphviz=2.38.0 pygraphviz
 ```
+
+### _Optional:_ Install `-spqr` requirements
+
+If you want to generate and visualize SPQR tree decompositions of the biconnected components within your assembly graphs (via the `-spqr` option of MetagenomeScope's preprocessing script), there are a few extra requirements you'll need to install. You can use the following commands to do this.
+
+First, let's download OGDF. These commands will download OGDF to a directory (named `OGDF`) inside your current working directory, so make sure to navigate to where you want this directory to be installed before running these commands (although if you want you can move the `OGDF` directory using `mv` afterward, so it's not a huge deal).
+ 
+```bash
+wget -O ogdf.zip http://amber-v7.cs.tu-dortmund.de/lib/exe/fetch.php/tech:ogdf.v2015.05.zip
+unzip ogdf.zip
+```
+
+Here we download the most recent (as of writing) stable release of OGDF. (Note that the installation methods have changed somewhat for later versions of OGDF, so using the v2015.05 release ("Baobab") is currently recommended.)
+
+Next, let's build OGDF so that we can link it with the SPQR script.
+
+```bash
+cd OGDF
+bash makeMakefile.sh
+# you can use the -j option here to parallelize this, if your system supports it
+make
+```
+
+Now we've built OGDF, and we're ready to build the SPQR script. Navigate to the `MetagenomeScope` directory (it should be located wherever you cloned the MetagenomeScope repository to in step 1), then run the following command to build the SPQR script (changing the directories in the brackets accordingly, based on wherever you installed OGDF to above):
+
+```
+make spqr IDIR=[OGDF/include/] RDIR=[OGDF/_release/]
+```
+
+If that all went successfully, congrats! You can now start using the `-spqr` option in MetagenomeScope's preprocessing script.
 
 ### _Optional:_ Verify that the dependencies were correctly installed
 
