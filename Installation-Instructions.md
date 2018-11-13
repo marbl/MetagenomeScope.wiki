@@ -120,6 +120,6 @@ MetagenomeScope's preprocessing script has now been installed on your machine. Y
 ```bash
 python2.7 graph_collator/collate.py -i [input assembly graph location] -o [output file prefix]
 ```
-(If you want, you can add the `MetagenomeScope/graph_collator` location to your `PATH` variable, which will let you directly run collate.py from any directory on your system.)
+(If you want, you can add the `MetagenomeScope/graph_collator` location to your `PATH` variable, which will let you directly run `collate.py` and the other executable files in `graph_collator/` from any directory on your system.)
 
 There are a lot of options available for the preprocessing script, which are detailed [here](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Options). However, the only required options are `-i` (to specify an input assembly graph file) and `-o` (to specify an output .db file prefix).
