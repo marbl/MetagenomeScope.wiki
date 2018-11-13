@@ -4,7 +4,7 @@ You can follow these instructions to get the preprocessing script up and running
 
 ## If you're in a hurry
 
-### Install [General Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements#general-requirements)
+### Clone Repository and Install [General Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements#general-requirements)
 These commands assume you have [git](https://git-scm.com/) and [conda](https://conda.io/docs/) installed on your system.
 
 ```bash
