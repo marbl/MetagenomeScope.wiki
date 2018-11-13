@@ -111,7 +111,7 @@ make spqrtest
 
 (For reference, you can also run `make test` to run both the general and SPQR tests.)
 
-If any errors do get thrown, then a dependency was likely not installed on your machine correctly. Double-check that each of the main dependencies in [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements) has been installed properly. If you run into problems with this, feel free to [contact us](https://github.com/marbl/MetagenomeScope/wiki/Contact) and we'll try to help out.
+If any errors do get thrown, then a dependency was likely not installed on your machine correctly. Double-check that each of the general requirements (and `-spqr` requirements, if the SPQR tests are failing for you) in [System Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements) has been installed properly. If you run into problems with this, feel free to [contact us](https://github.com/marbl/MetagenomeScope/wiki/Contact) and we'll try to help out.
 
 ### That's it!
 
