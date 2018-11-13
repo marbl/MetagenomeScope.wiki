@@ -76,7 +76,7 @@ unzip ogdf.zip
 
 Here we download the most recent (as of writing) stable release of OGDF. (Note that the installation methods have changed somewhat for later versions of OGDF, so using the v2015.05 release ("Baobab") is currently recommended.)
 
-Next, let's build OGDF so that we can link it with the SPQR script.
+Next, let's build OGDF so that we can link it with the SPQR script. This might take a while, depending on your system.
 
 ```bash
 cd OGDF
