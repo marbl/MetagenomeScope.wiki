@@ -91,7 +91,7 @@ Now we've built OGDF, and we're ready to build the SPQR script. Navigate to the 
 make spqr IDIR=[OGDF/include/] RDIR=[OGDF/_release/]
 ```
 
-If that all went successfully, congrats! You can now use the `-spqr` option in MetagenomeScope's preprocessing script (assuming the other [`-spqr` Requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements#-spqr-requirements) have been properly installed).
+If that all went successfully, congrats! You can now use the `-spqr` option in MetagenomeScope's preprocessing script (assuming the other [`-spqr` requirements](https://github.com/marbl/MetagenomeScope/wiki/System-Requirements#-spqr-requirements) have been properly installed).
 
 If building the SPQR script in that last command failed: you may need to modify the `COMPILER` and `CFLAGS` variables in `Makefile` if you need to use a different C++ compiler than `g++`. For reference, I ran into some trouble with this when compiling the script on macOS 10.13 (I kept getting an error for "undefined symbols for architecture x86_64"). Per a few Stack Overflow answers (notably [1](https://stackoverflow.com/a/7533380), [2](https://stackoverflow.com/a/19535525)) I ended up installing the `gcc49` package via [Homebrew](https://brew.sh/) and using `g++-4.9` instead of g++, which solved the problem.
 
