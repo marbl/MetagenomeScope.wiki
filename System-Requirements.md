@@ -1,4 +1,4 @@
-*(These requirements are just for the preprocessing script -- for the viewer interface side of MetagenomeScope, see [this section](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Overview#browser-requirements) of the wiki.)*
+**(These requirements are just for the preprocessing script -- for the viewer interface side of MetagenomeScope, see [this section](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Overview#browser-requirements) of the wiki.)**
 
 If you just want to generate layouts for the "standard mode" of MetagenomeScope (i.e. without using the `-spqr` option), you'll just need the [General Requirements](#general-requirements) listed below.
 
