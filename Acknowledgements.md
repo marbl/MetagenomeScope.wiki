@@ -29,7 +29,7 @@ This page describes the various libraries and programs used in MetagenomeScope's
       from the [Glyphicon](http://glyphicons.com/) Halflings set,
       included with Bootstrap.
     * The color selection functionality in the viewer interface uses the
-      [Bootstrap Colorpicker](https://farbelous.github.io/bootstrap-colorpicker/) plugin.
+      [Bootstrap Colorpicker](https://farbelous.io/bootstrap-colorpicker/v2/) plugin.
     * Also, the markup used for the base of the modal dialogs in the viewer
       interface was adapted from Bootstrap's [documentation on modals](https://getbootstrap.com/docs/3.3/javascript/#modals).
 * [Electron](https://electronjs.org/)
