@@ -1,4 +1,4 @@
-This page describes the various libraries and programs used in MetagenomeScope's code.
+This page describes the various libraries and programs used in (and used by) MetagenomeScope's code.
 
 ## Preprocessing Script
 
@@ -14,7 +14,7 @@ This page describes the various libraries and programs used in MetagenomeScope's
   * Used to parse command-line arguments in `spqr.cpp`.
 * [pysqlite](https://github.com/ghaering/pysqlite)
   * Used to create [sqlite3](https://sqlite.org/) databases to be loaded in the viewer interface.
-* [pytest](https://docs.pytest.org/en/latest/) and [Travis-CI](https://travis-ci.org/)
+* [pytest](https://docs.pytest.org/en/latest/)
   * Used to test the preprocessing script.
 
 ## Viewer Interface
@@ -32,6 +32,9 @@ This page describes the various libraries and programs used in MetagenomeScope's
       [Bootstrap Colorpicker](https://farbelous.io/bootstrap-colorpicker/v2/) plugin.
     * Also, the markup used for the base of the modal dialogs in the viewer
       interface was adapted from Bootstrap's [documentation on modals](https://getbootstrap.com/docs/3.3/javascript/#modals).
+* [Mocha](https://mochajs.org/) and [Chai](https://www.chaijs.com/)
+    * Used to test the viewer interface.
+    * Also, [mocha-headless-chrome](https://github.com/direct-adv-interfaces/mocha-headless-chrome) is used to headlessly test the viewer interface in Travis-CI.
 * [Electron](https://electronjs.org/)
     * Used for the "desktop app" version of the viewer interface under development, located in the `electron/` directory of this repository.
 * [csso](https://github.com/css/csso)/[csso-cli](https://github.com/css/csso-cli), [UglifyJS](https://github.com/mishoo/UglifyJS2), and [html-minifier](https://github.com/kangax/html-minifier) are used to minify CSS, JS, and HTML code for the viewer interface, respectively.
