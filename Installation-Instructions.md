@@ -27,7 +27,7 @@ python2.7 graph_collator/collate.py -i [input assembly graph location] -o [outpu
 This assumes you're still in the `MetagenomeScope` directory. Also note that this doesn't take care of installing GTS or `sfdp`, so you'll need to make sure these are installed before building the SPQR script.
 
 ```bash
-wget -O ogdf.zip http://amber-v7.cs.tu-dortmund.de/lib/exe/fetch.php/tech:ogdf.v2015.05.zip
+wget -O ogdf.zip https://ogdf.uos.de/wp-content/uploads/2019/04/ogdf.v2015.05.zip
 unzip ogdf.zip
 cd OGDF
 bash makeMakefile.sh
