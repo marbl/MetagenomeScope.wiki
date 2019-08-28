@@ -1,10 +1,9 @@
-**(These requirements are just for the preprocessing script -- for the viewer interface side of MetagenomeScope, see [this section](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Overview#browser-requirements) of the wiki.)**
+## Prefix
+**In general, the [installation instructions](https://github.com/marbl/MetagenomeScope/wiki/Installation-Instructions) should be sufficient for most use cases—you shouldn't need to bother reading this page.** However, if you do want to install each requirement individually for some reason, this page should be helpful.
 
 If you just want to generate layouts for the "standard mode" of MetagenomeScope (i.e. without using the `-spqr` option), you'll just need the [General Requirements](#general-requirements) listed below.
 
 However, if you want to generate layouts for the SPQR "decomposition mode" of MetagenomeScope (i.e. using the `-spqr` command-line option), there are some extra system requirements you'll have to follow in order for the preprocessing script to work properly. In this case, you'll need **both** the [General Requirements](#general-requirements) and [`-spqr` Requirements](#-spqr-requirements) listed below.
-
-These lists include some links to installation instructions, if you want to install them one-at-a-time. See the [Installation Instructions](https://github.com/marbl/MetagenomeScope/wiki/Installation-Instructions) page for instructions for installing all of the general requirements at once via [conda](https://conda.io/docs/), which is recommended.
 
 ## General Requirements
 
