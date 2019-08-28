@@ -27,7 +27,7 @@ graph may be different from the number of connected components in the
 "decomposition mode" view of the graph -- see the "Assembly info" button for
 information on the number of connected components in each mode.
 
-\* See [here](https://github.com/marbl/MetagenomeScope/wiki/Installation-Instructions) for instructions on downloading and installing the code in this repository. If you just want to use a local copy of the viewer interface without running the preprocessing script, all you need to do is run:
+\* If you just want to use a local copy of the viewer interface, you can download MetagenomeScope's code by running the following command:
 
 ```bash
 git clone https://github.com/marbl/MetagenomeScope.git
