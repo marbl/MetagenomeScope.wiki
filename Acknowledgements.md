@@ -36,7 +36,7 @@ This page describes the various libraries and programs used in (and used by) Met
       [Bootstrap Colorpicker](https://farbelous.io/bootstrap-colorpicker/v2/) plugin.
     * Also, the markup used for the base of the modal dialogs in the viewer
       interface was adapted from Bootstrap's [documentation on modals](https://getbootstrap.com/docs/3.3/javascript/#modals).
-* [Mocha](https://mochajs.org/), [Chai](https://www.chaijs.com/), [mocha-headless-chrome](https://github.com/direct-adv-interfaces/mocha-headless-chrome)
+* [Mocha](https://mochajs.org/), [Chai](https://www.chaijs.com/), [mocha-headless-chrome](https://github.com/direct-adv-interfaces/mocha-headless-chrome), [nyc](https://istanbul.js.org/)
     * Used to test the viewer interface.
 * [Prettier](https://prettier.io/), [jshint](https://jshint.com/)
     * Used for style-checking and linting.
@@ -54,7 +54,7 @@ See [the README](https://github.com/marbl/MetagenomeScope/blob/master/tests/READ
 ## Miscellaneous
 
 * [Travis-CI](https://travis-ci.org/)
-* [CodeCov](https://codecov.io/)
+* [Codecov](https://codecov.io/)
 
 ## Code Links
 
