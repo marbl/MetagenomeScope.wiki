@@ -14,7 +14,7 @@ This page describes the various libraries and programs used in (and used by) Met
   * Used to parse command-line arguments in `spqr.cpp`.
 * [pysqlite](https://github.com/ghaering/pysqlite)
   * Used to create [sqlite3](https://sqlite.org/) databases to be loaded in the viewer interface.
-- [futurize](https://python-future.org/futurize.html)
+* [futurize](https://python-future.org/futurize.html)
   * Was used as a starting point when converting code from Python 2 to Python 3.
 * [pytest](https://docs.pytest.org/en/latest/)
   * Used to test the preprocessing script.
@@ -53,8 +53,8 @@ See [the README](https://github.com/marbl/MetagenomeScope/blob/master/tests/READ
 
 ## Miscellaneous
 
-- [Travis-CI](https://travis-ci.org/)
-- [CodeCov](https://codecov.io/)
+* [Travis-CI](https://travis-ci.org/)
+* [CodeCov](https://codecov.io/)
 
 ## Code Links
 
