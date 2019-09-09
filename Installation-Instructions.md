@@ -5,7 +5,7 @@ You can follow these instructions to get the preprocessing script up and running
 These commands assume you have [git](https://git-scm.com/) and [conda](https://conda.io/docs/) installed on your system, and that you're using a Linux or macOS system.
 
 ```bash
-conda create -n metagenomescope python=3.6 graphviz=2.38.0 pygraphviz numpy
+conda create -n metagenomescope -c anaconda python=3.6 graphviz=2.38.0 pygraphviz numpy
 source activate metagenomescope
 pip install git+https://github.com/marbl/MetagenomeScope.git
 mgsc -i [input assembly graph location] -o [output file prefix]
@@ -47,7 +47,7 @@ cd ..
 make spqr IDIR=OGDF/include/ RDIR=OGDF/_release/
 conda deactivate
 # Finally, create a "normal" environment that we'll install MetagenomeScope into
-conda create -n metagenomescope_spqr python=3.6 graphviz=2.38.0 pygraphviz numpy
+conda create -n metagenomescope_spqr -c anaconda python=3.6 graphviz=2.38.0 pygraphviz numpy
 source activate metagenomescope_spqr
 # Now, pip-install MetagenomeScope from the current directory
 pip install -e .
