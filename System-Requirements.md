@@ -1,3 +1,5 @@
+**NOTE: This page is out-of-date. I'm working on fixing it.**
+
 ## Prefix
 **In general, the [installation instructions](https://github.com/marbl/MetagenomeScope/wiki/Installation-Instructions) should be sufficient for most use cases—you shouldn't need to bother reading this page.** However, if you do want to install each requirement individually for some reason, this page should be helpful.
 
