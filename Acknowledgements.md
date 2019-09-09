@@ -16,7 +16,7 @@ This page describes the various libraries and programs used in (and used by) Met
   * Used to create [sqlite3](https://sqlite.org/) databases to be loaded in the viewer interface.
 * [futurize](https://python-future.org/futurize.html)
   * Was used as a starting point when converting code from Python 2 to Python 3.
-* [pytest](https://docs.pytest.org/en/latest/)
+* [pytest](https://docs.pytest.org/en/latest/), [pytest-cov](https://pytest-cov.readthedocs.io/en/latest/)
   * Used to test the preprocessing script.
 * [Flake8](http://flake8.pycqa.org/en/latest/), [Black](https://black.readthedocs.io/en/stable/)
     * Used for style-checking and linting.
