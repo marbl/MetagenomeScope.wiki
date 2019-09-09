@@ -8,7 +8,7 @@ This page describes the various libraries and programs used in (and used by) Met
   * Used to calculate percentiles during edge thickness scaling.
 * [MetaCarvel](https://github.com/marbl/MetaCarvel)
   * MetagenomeScope's version of `spqr.cpp` was derived from MetaCarvel's version of `spqr.cpp`.
-* [OGDF](http://www.ogdf.net/doku.php)
+* [OGDF](https://ogdf.uos.de/)
   * Used to construct SPQR trees in `spqr.cpp`.
 * [cmdline.h](https://github.com/tanakh/cmdline)
   * Used to parse command-line arguments in `spqr.cpp`.
