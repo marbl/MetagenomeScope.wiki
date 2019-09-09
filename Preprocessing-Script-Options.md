@@ -2,10 +2,10 @@ Running `collate.py` will process an assembly graph file so that it can be visua
 
 ## Usage
 ```
-usage: collate.py [-h] -i INPUTFILE -o OUTPUTPREFIX [-d OUTPUTDIRECTORY] [-w]
-                  [-ub USERBUBBLEFILE] [-ubl] [-up USERPATTERNFILE] [-upl]
-                  [-spqr] [-nt] [-b BICOMPONENTFILE] [-sp] [-pg] [-px] [-nbdf]
-                  [-npdf]
+usage: mgsc [-h] -i INPUTFILE -o OUTPUTPREFIX [-d OUTPUTDIRECTORY] [-w]
+            [-maxn MAXNODECOUNT] [-maxe MAXEDGECOUNT] [-ub USERBUBBLEFILE]
+            [-ubl] [-up USERPATTERNFILE] [-upl] [-spqr] [-b BICOMPONENTFILE]
+            [-sp] [-pg] [-px] [-nbdf] [-npdf]
 
 Prepares an assembly graph file for visualization, generating a database file
 that can be loaded in the MetagenomeScope viewer interface.
@@ -27,6 +27,14 @@ optional arguments:
   -w, --overwrite       overwrite output files (if this isn't passed, and a
                         non-auxiliary file would need to be overwritten, an
                         error will be raised)
+  -maxn MAXNODECOUNT, --maxnodecount MAXNODECOUNT
+                        connected components with more nodes than this value
+                        will not be laid out or available for display in the
+                        viewer interface (default 7999, must be at least 1)
+  -maxe MAXEDGECOUNT, --maxedgecount MAXEDGECOUNT
+                        connected components with more edges than this value
+                        will not be laid out or available for display in the
+                        viewer interface (default 7999, must be at least 1)
   -ub USERBUBBLEFILE, --userbubblefile USERBUBBLEFILE
                         file describing pre-identified bubbles in the graph,
                         in the format of MetaCarvel's bubbles.txt output: each
@@ -55,10 +63,8 @@ optional arguments:
   -spqr, --computespqrdata
                         compute data for the SPQR "decomposition modes" in
                         MetagenomeScope; necessitates a few additional system
-                        requirements (see wiki for details)
-  -nt, --notriangulation
-                        disable triangle smoothing in the SPQR mode (this
-                        argument is only used if -spqr is pased)
+                        requirements (see MetagenomeScope's installation
+                        instructions wiki page for details)
   -b BICOMPONENTFILE, --bicomponentfile BICOMPONENTFILE
                         file containing bicomponent information for the
                         assembly graph (this argument is only used if -spqr is
