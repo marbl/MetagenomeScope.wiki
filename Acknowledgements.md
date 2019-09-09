@@ -38,7 +38,8 @@ This page describes the various libraries and programs used in (and used by) Met
     * Used to test the viewer interface.
 * [prettier](https://prettier.io/), [jshint](https://jshint.com/)
     * Used for style-checking and linting.
-* [csso](https://github.com/css/csso)/[csso-cli](https://github.com/css/csso-cli), [UglifyJS](https://github.com/mishoo/UglifyJS2), and [html-minifier](https://github.com/kangax/html-minifier) are used to minify CSS, JS, and HTML code for the viewer interface, respectively.
+* [csso](https://github.com/css/csso)/[csso-cli](https://github.com/css/csso-cli), [UglifyJS](https://github.com/mishoo/UglifyJS2), and [html-minifier](https://github.com/kangax/html-minifier)
+    * Code minification.
 * The JS code in `loadajaxDB()` in the viewer interface that performs an
   XMLHttpRequest was based on [this article](http://www.henryalgus.com/reading-binary-files-using-jquery-ajax/) by Henry Algus.
 * `drawEdgeWeightHistogram()` in the viewer interface's JS code was
