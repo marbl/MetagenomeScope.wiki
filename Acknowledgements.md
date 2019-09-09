@@ -40,7 +40,7 @@ This page describes the various libraries and programs used in (and used by) Met
     * Used to test the viewer interface.
 * [Prettier](https://prettier.io/), [jshint](https://jshint.com/)
     * Used for style-checking and linting.
-* [csso](https://github.com/css/csso)/[csso-cli](https://github.com/css/csso-cli), [UglifyJS](https://github.com/mishoo/UglifyJS2), and [html-minifier](https://github.com/kangax/html-minifier)
+* [csso-cli](https://github.com/css/csso-cli), [UglifyJS](https://github.com/mishoo/UglifyJS2), and [html-minifier](https://github.com/kangax/html-minifier)
     * Code minification.
 
 ## [Info Site](https://marbl.github.io/MetagenomeScope)
