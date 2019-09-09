@@ -24,7 +24,8 @@ Most of MetagenomeScope's code (at least on the command-line side of things) is 
 In order to compile this for your system, there are some extra steps. This installation will involve creating two conda environments (the first one is temporary and just used to compile the SPQR script; the second one is the one we will install MetagenomeScope into).
 
 ```bash
-# Instead of pip installing, clone the MetagenomeScope source directly
+# Instead of pip installing, clone the MetagenomeScope source code to your
+# current working directory
 git clone https://github.com/marbl/MetagenomeScope.git
 cd MetagenomeScope
 # Create a temporary conda environment that we'll use to compile the SPQR script
