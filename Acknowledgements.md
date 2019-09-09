@@ -38,7 +38,7 @@ This page describes the various libraries and programs used in (and used by) Met
       interface was adapted from Bootstrap's [documentation on modals](https://getbootstrap.com/docs/3.3/javascript/#modals).
 * [Mocha](https://mochajs.org/), [Chai](https://www.chaijs.com/), [mocha-headless-chrome](https://github.com/direct-adv-interfaces/mocha-headless-chrome)
     * Used to test the viewer interface.
-* [prettier](https://prettier.io/), [jshint](https://jshint.com/)
+* [Prettier](https://prettier.io/), [jshint](https://jshint.com/)
     * Used for style-checking and linting.
 * [csso](https://github.com/css/csso)/[csso-cli](https://github.com/css/csso-cli), [UglifyJS](https://github.com/mishoo/UglifyJS2), and [html-minifier](https://github.com/kangax/html-minifier)
     * Code minification.
