@@ -40,10 +40,6 @@ This page describes the various libraries and programs used in (and used by) Met
     * Used for style-checking and linting.
 * [csso](https://github.com/css/csso)/[csso-cli](https://github.com/css/csso-cli), [UglifyJS](https://github.com/mishoo/UglifyJS2), and [html-minifier](https://github.com/kangax/html-minifier)
     * Code minification.
-* The JS code in `loadajaxDB()` in the viewer interface that performs an
-  XMLHttpRequest was based on [this article](http://www.henryalgus.com/reading-binary-files-using-jquery-ajax/) by Henry Algus.
-* `drawEdgeWeightHistogram()` in the viewer interface's JS code was
-  based on [this example of using a D3.js histogram](https://gist.github.com/mbostock/3048450) by Mike Bostock.
 
 ## [Info Site](https://marbl.github.io/MetagenomeScope)
 
@@ -57,6 +53,6 @@ See [the README](https://github.com/marbl/MetagenomeScope/blob/master/tests/READ
 
 There are a couple of locations throughout MetagenomeScope's source code
 (in addition to the places mentioned above) where the solution was non-trivially based on an
-article or example. These places are marked in the source code with a comment
-including the string `CODELINK:`, and should all contain a URL to their
+article or example. These places should be marked in the source code with a comment
+including the string `CODELINK:` -- at the very least, they should all contain a URL to their
 original source.
