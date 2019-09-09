@@ -16,6 +16,8 @@ This page describes the various libraries and programs used in (and used by) Met
   * Used to create [sqlite3](https://sqlite.org/) databases to be loaded in the viewer interface.
 * [pytest](https://docs.pytest.org/en/latest/)
   * Used to test the preprocessing script.
+* [flake8](http://flake8.pycqa.org/en/latest/), [black](https://black.readthedocs.io/en/stable/)
+    * Used for style-checking and linting.
 
 ## Viewer Interface
 * [sql.js](https://github.com/kripken/sql.js/)
@@ -32,11 +34,10 @@ This page describes the various libraries and programs used in (and used by) Met
       [Bootstrap Colorpicker](https://farbelous.io/bootstrap-colorpicker/v2/) plugin.
     * Also, the markup used for the base of the modal dialogs in the viewer
       interface was adapted from Bootstrap's [documentation on modals](https://getbootstrap.com/docs/3.3/javascript/#modals).
-* [Mocha](https://mochajs.org/) and [Chai](https://www.chaijs.com/)
+* [Mocha](https://mochajs.org/), [Chai](https://www.chaijs.com/), [mocha-headless-chrome](https://github.com/direct-adv-interfaces/mocha-headless-chrome)
     * Used to test the viewer interface.
-    * Also, [mocha-headless-chrome](https://github.com/direct-adv-interfaces/mocha-headless-chrome) is used to headlessly test the viewer interface in Travis-CI.
-* [Electron](https://electronjs.org/)
-    * Used for the "desktop app" version of the viewer interface under development, located in the `electron/` directory of this repository.
+* [prettier](https://prettier.io/), [jshint](https://jshint.com/)
+    * Used for style-checking and linting.
 * [csso](https://github.com/css/csso)/[csso-cli](https://github.com/css/csso-cli), [UglifyJS](https://github.com/mishoo/UglifyJS2), and [html-minifier](https://github.com/kangax/html-minifier) are used to minify CSS, JS, and HTML code for the viewer interface, respectively.
 * The JS code in `loadajaxDB()` in the viewer interface that performs an
   XMLHttpRequest was based on [this article](http://www.henryalgus.com/reading-binary-files-using-jquery-ajax/) by Henry Algus.
