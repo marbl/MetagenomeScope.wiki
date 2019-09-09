@@ -24,7 +24,7 @@ MetagenomeScope's preprocessing script directly writes to a file; all
 other file creation operations are done by other processes, e.g. the
 SPQR script or pysqlite.) This approach allows us to guarantee an
 error will be thrown and no data will be erroneously written if
-the aforemantioned race condition happens.
+the aforementioned race condition happens.
 
 (Note that, for NFS, this approach only works "...when using NFSv3
 or later on kernel 2.6 or later," according to the open(2) man page as
