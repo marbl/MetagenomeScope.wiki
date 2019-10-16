@@ -64,4 +64,4 @@ Now we're free to use MetagenomeScope with a version of the SPQR script that sup
 ```bash
 mgsc -i [input assembly graph location] -o [output file prefix] -spqr
 ```
-(Note that the `metagenomescope_spqr` conda environment will need to be activated to use MetagenomeScope.)
+(Note that the `metagenomescope_spqr` conda environment will need to be activated in order to use MetagenomeScope.)
