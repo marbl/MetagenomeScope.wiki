@@ -49,6 +49,8 @@ make
 # binary that supports your system.
 cd ..
 make spqr IDIR=OGDF/include/ RDIR=OGDF/_release/
+
+# Deactivate the temporary Python 2 conda environment (you can delete it if you want)
 conda deactivate
 
 # Finally, create a "normal" environment that we'll install MetagenomeScope into
@@ -62,3 +64,4 @@ Now we're free to use MetagenomeScope with a version of the SPQR script that sup
 ```bash
 mgsc -i [input assembly graph location] -o [output file prefix] -spqr
 ```
+(Note that the `metagenomescope_spqr` conda environment will need to be activated to use MetagenomeScope.)
