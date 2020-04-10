@@ -1,4 +1,4 @@
-# Preprocessing Script
+## Preprocessing Script
 
 [Overview](https://github.com/marbl/MetagenomeScope/wiki/Preprocessing-Script-Overview)
   * [Installation Instructions](https://github.com/marbl/MetagenomeScope/wiki/Installation-Instructions)
@@ -7,7 +7,7 @@
 
   * [Implementation Details for the "Overwrite" Option](https://github.com/marbl/MetagenomeScope/wiki/Implementation-Details-for-the-%22Overwrite%22-Option)
 
-# Viewer Interface
+## Viewer Interface
 
 [Overview](https://github.com/marbl/MetagenomeScope/wiki/Viewer-Interface-Overview)
 
@@ -28,7 +28,7 @@
 
 * [Customizing Your Own Demo](https://github.com/marbl/MetagenomeScope/wiki/Customizing-Your-Own-Demo)
 
-# Tutorial
+## Tutorial
 **(Work in progress)**
 
 [Overview](https://github.com/marbl/MetagenomeScope/wiki/Tutorial)
@@ -37,7 +37,7 @@
 
 * Viewer Interface Tutorial
 
-# Miscellany
+## Miscellany
 
 [Demo](https://github.com/marbl/MetagenomeScope/wiki/Demo)
 
