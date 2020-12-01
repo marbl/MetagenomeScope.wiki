@@ -19,6 +19,8 @@ This page describes the various libraries and programs used in (and used by) Met
   * Also, the toggling protocol and code used for the control panel of the viewer interface was inspired by a similar mechanism used in [this Cytoscape.js demo](http://js.cytoscape.org/demos/2ebdc40f1c2540de6cf0/) (code repository [here](https://github.com/cytoscape/cytoscape.js/tree/master/documentation/demos/colajs-graph)).
   * For collapsing/uncollapsing patterns, the ["cytoscape-expand-collapse" extension](http://ivis-at-bilkent.github.io/cytoscape.js-expand-collapse/) is used.
 * [jQuery](https://jquery.com/)
+* [RequireJS](https://requirejs.org/)
+* [Underscore.js](https://underscorejs.org/)
 * [Bootstrap](http://getbootstrap.com/)
     * The icons used to theme various controls in the viewer application are
       from the [Glyphicon](http://glyphicons.com/) Halflings set,
