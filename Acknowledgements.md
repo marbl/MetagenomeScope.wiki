@@ -38,7 +38,7 @@ See [the README](https://github.com/marbl/MetagenomeScope/blob/master/docs/READM
 
 ## Test Data
 
-See [the README](https://github.com/marbl/MetagenomeScope/blob/master/tests/README.md) in the `tests/` folder of this repository.
+See [the README](https://github.com/marbl/MetagenomeScope/blob/master/metagenomescope/tests/README.md) in the `tests/` folder of this repository.
 
 ## Miscellaneous
 
